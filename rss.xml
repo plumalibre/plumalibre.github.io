@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 28 Nov 2026 20:42:22 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 21:07:55 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</title>
+    <link>https://plumalibre.press/articulos/madres-de-movir-obligadas-a-trabajar-en-el-campo-p.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/madres-de-movir-obligadas-a-trabajar-en-el-campo-p.html</guid>
+    <description>Integrantes del Movimiento de Víctimas del Régimen (MOVIR) en El Salvador informaron que diversas madres de personas detenidas durante el régimen de excepción recurren a labores agrícolas para reunir </description>
+    <category>Social</category>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000122553.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</title>
     <link>https://plumalibre.press/articulos/estados-unidos-registra-su-mayor-quiebra-bancaria.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/armenia-sonsonate-parque-central-kiosco.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>El director fundador de El Faro, Carlos Dada, será galardonado con el Premio Gwen Ifill a la Libertad de Prensa en Nueva York</title>
-    <link>https://plumalibre.press/articulos/el-director-fundador-de-el-faro-carlos-dada-sera-g.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/el-director-fundador-de-el-faro-carlos-dada-sera-g.html</guid>
-    <description>​El periodista salvadoreño Carlos Dada, director fundador del periódico digital El Faro, recibirá este jueves 19 de noviembre el Premio Gwen Ifill a la Libertad de Prensa. La distinción será entregada</description>
-    <category>Social</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000115489.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

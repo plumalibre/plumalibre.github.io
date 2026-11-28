@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 28 Nov 2026 19:55:34 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 28 Nov 2026 20:42:22 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</title>
+    <link>https://plumalibre.press/articulos/estados-unidos-registra-su-mayor-quiebra-bancaria.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/estados-unidos-registra-su-mayor-quiebra-bancaria.html</guid>
+    <description>​El sistema financiero estadounidense enfrentó este viernes un nuevo sacudón tras el cierre oficial del United Fidelity Bank, una entidad con sede en Indiana. La medida representa la mayor quiebra ban</description>
+    <category>Economía</category>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000122519.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Joven de 15 años es trasladado en helicóptero tras accidente que dejó ocho lesionados en El Canelo</title>
     <link>https://plumalibre.press/articulos/joven-15-anos-trasladado-helicoptero-accidente-ocho-lesionados-el-canelo-sonsonate.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000115489.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Ascienden a 593 los privados de libertad fallecidos bajo el régimen de excepción tras reportarse cinco nuevos decesos en hospitales</title>
-    <link>https://plumalibre.press/articulos/ascienden-a-593-los-privados-de-libertad-fallecido.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/ascienden-a-593-los-privados-de-libertad-fallecido.html</guid>
-    <description>​Tres mujeres y dos hombres, recluidos en los penales de Apanteos e Izalco, murieron recientemente por complicaciones médicas, según denunciaron colectivos de familiares.</description>
-    <category>Social</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000115675.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -40,20 +40,4 @@
       <news:title>Claudia Ortiz cuestiona el origen de $860 millones en nueva deuda y advierte sobre el uso de ahorros de los salvadoreños</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/salvadoreno-gana-millon-loteria-massachusetts-arrestado-ice-east-boston.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-25T22:24:00-06:00</news:publication_date>
-      <news:title>Salvadoreño gana $1 millón en la lotería y seis días después lo arresta ICE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/kilmar-abrego-garcia-sale-de-estados-unidos-y-lleg.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-25</news:publication_date>
-      <news:title>​Kilmar Ábrego García sale de Estados Unidos y llega a España y pone fin a 20 meses de batalla legal por su deportación</news:title>
-    </news:news>
-  </url>
 </urlset>

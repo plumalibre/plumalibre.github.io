@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 29 Nov 2026 01:12:57 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 05:13:05 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</title>
@@ -24,6 +24,15 @@
     <category>Internacional</category>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122845.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>  ​Frijoles antes que &amp;quot;chuletón&amp;quot;  El periodista Roberto Valencia afirma que rechazó ofertas de trabajo &amp;quot;muy bien pagadas&amp;quot; en el Gobierno para no integrarse a lo que critica</title>
+    <link>https://plumalibre.press/articulos/frijoles-antes-que-chuleton-el-periodista-roberto.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/frijoles-antes-que-chuleton-el-periodista-roberto.html</guid>
+    <description>​En un video difundido en su canal de YouTube, Crónicas Guanacas, el periodista salvadoreño Roberto Valencia aseguró que le han ofrecido puestos de trabajo &amp;quot;muy bien pagados&amp;quot; dentro del Gobierno, pero</description>
+    <category>Opinión</category>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000122939.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/asamblea-legislativa-pleno-860-millones-titulos-valores.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>«No lo vamos a revelar»: el Gobierno mantiene en secreto el acuerdo que ampara a 2,000 soldados en Haití</title>
-    <link>https://plumalibre.press/articulos/ulloa-no-revelara-acuerdo-haiti-2000-soldados-salvadorenos.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/ulloa-no-revelara-acuerdo-haiti-2000-soldados-salvadorenos.html</guid>
-    <description>Félix Ulloa dijo que el convenio se hará público «cuando las condiciones diplomáticas lo permitan». Amnistía Internacional pidió conocer las reglas de uso de la fuerza y a quién rinden cuentas las tropas.</description>
-    <category>Política</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/felix-ulloa-acuerdo-haiti-no-lo-vamos-a-revelar.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

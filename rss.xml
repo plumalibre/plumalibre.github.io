@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 28 Nov 2026 21:07:55 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 01:12:57 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</title>
@@ -15,6 +15,15 @@
     <category>Social</category>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122553.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>La euforia de Bukele en Haití le pasa una costosa factura política: ¿y ahora qué?</title>
+    <link>https://plumalibre.press/articulos/la-euforia-de-bukele-en-haiti-le-pasa-una-costosa.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/la-euforia-de-bukele-en-haiti-le-pasa-una-costosa.html</guid>
+    <description>Un artículo de opinión publicado el pasado 25 de noviembre por el analista Ociel Alí López en el medio internacional RT señala que el despliegue militar de El Salvador en Haití atraviesa su momento má</description>
+    <category>Internacional</category>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000122845.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/felix-ulloa-acuerdo-haiti-no-lo-vamos-a-revelar.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Niña de 10 años pierde la vida tras sufrir una descarga eléctrica en su casa, en Armenia</title>
-    <link>https://plumalibre.press/articulos/nina-10-anos-pierde-la-vida-descarga-electrica-vivienda-armenia-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/nina-10-anos-pierde-la-vida-descarga-electrica-vivienda-armenia-sonsonate.html</guid>
-    <description>Ocurrió la tarde de este martes 17 de noviembre. Sus familiares la llevaron de emergencia a la Unidad de Salud de Armenia, donde el personal médico confirmó que ya no tenía signos vitales.</description>
-    <category>Social</category>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/armenia-sonsonate-parque-central-kiosco.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

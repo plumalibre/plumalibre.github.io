@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 29 Nov 2026 05:21:23 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:45:26 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Pedro Sánchez llama a votar &amp;quot;en masa&amp;quot; para frenar a la derecha y la extrema derecha en España</title>
+    <link>https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</guid>
+    <description>El presidente del Gobierno español y candidato socialista a la reelección, Pedro Sánchez, llamó este domingo a los ciudadanos a votar &amp;quot;en masa&amp;quot; durante la jornada de elecciones generales anticipadas e</description>
+    <category>Internacional</category>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000122962.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</title>
     <link>https://plumalibre.press/articulos/madres-de-movir-obligadas-a-trabajar-en-el-campo-p.html</link>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000116058.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Asamblea autoriza deuda por hasta $860 millones sin pasar por comisión</title>
-    <link>https://plumalibre.press/articulos/asamblea-autoriza-deuda-860-millones-titulos-valores-dispensa-de-tramite.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/asamblea-autoriza-deuda-860-millones-titulos-valores-dispensa-de-tramite.html</guid>
-    <description>Con 57 votos y dispensa de trámite, los diputados autorizaron a Hacienda a emitir títulos valores para financiar el presupuesto 2027. La oposición votó en contra y preguntó para qué es el dinero.</description>
-    <category>Política</category>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/asamblea-legislativa-pleno-860-millones-titulos-valores.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

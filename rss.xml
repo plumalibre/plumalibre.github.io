@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 29 Nov 2026 12:45:26 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 04:03:49 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Pedro Sánchez llama a votar &amp;quot;en masa&amp;quot; para frenar a la derecha y la extrema derecha en España</title>
@@ -15,6 +15,15 @@
     <category>Internacional</category>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122962.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Obispos de Centroamérica rechazan los liderazgos autoritarios como salida a las crisis regionales</title>
+    <link>https://plumalibre.press/articulos/obispos-de-centroamerica-rechazan-los-liderazgos-a.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/obispos-de-centroamerica-rechazan-los-liderazgos-a.html</guid>
+    <description>El Secretariado Episcopal de América Central (Sedac) concluye su 84.ª Asamblea en Costa Rica con un llamado a defender la democracia, el medioambiente y a los sectores más vulnerables.  ​Los liderazgo</description>
+    <category>Religión</category>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000123522.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</title>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/gestores-transito-vmt-capturados-cohecho-los-proceres-pnc.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>La JVE denuncia operar «casi a ciegas» a tres meses de las elecciones de 2027 por falta de información, recursos y control sobre el TSE</title>
-    <link>https://plumalibre.press/articulos/la-jve-denuncia-operar-casi-a-ciegas-a-tres-meses.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/la-jve-denuncia-operar-casi-a-ciegas-a-tres-meses.html</guid>
-    <description>​A tres meses de los comicios de 2027, la Junta de Vigilancia Electoral (JVE) —señalada como el último espacio donde los partidos políticos fiscalizan al Tribunal Supremo Electoral (TSE)— enfrenta ser</description>
-    <category>Política</category>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000116058.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

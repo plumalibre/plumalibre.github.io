@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -46,38 +54,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/joven-15-anos-trasladado-helicoptero-accidente-ocho-lesionados-el-canelo-sonsonate.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-27T23:27:00-06:00</news:publication_date>
-      <news:title>Joven de 15 años es trasladado en helicóptero tras accidente que dejó ocho lesionados en El Canelo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/el-salvador-pais-centroamerica-estados-unidos-mas-niega-visa.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-27T16:25:00-06:00</news:publication_date>
-      <news:title>El Salvador, el país de Centroamérica al que Estados Unidos más le niega la visa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/comunidades-costeras-de-conchagua-denuncian-amenaz.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Comunidades costeras de Conchagua denuncian amenazas de desalojo ante megaproyectos y señalan al cantante Marc Anthony</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/cautela-y-baja-afluencia-marcan-el-black-friday-en.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Cautela y baja afluencia marcan el Black Friday en los centros comerciales de El Salvador</news:title>
     </news:news>
   </url>
 </urlset>

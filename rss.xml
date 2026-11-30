@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Mon, 30 Nov 2026 04:03:49 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 17:22:27 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</title>
+    <link>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</guid>
+    <description>El expresidente de Filipinas, Rodrigo Duterte, se declaró este lunes «no culpable de los tres cargos» de crímenes de lesa humanidad que le imputa la Corte Penal Internacional (CPI), durante la audienc</description>
+    <category>Internacional</category>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000123791.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Pedro Sánchez llama a votar &amp;quot;en masa&amp;quot; para frenar a la derecha y la extrema derecha en España</title>
     <link>https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/accidente-quebrada-espanola-izalco-rescate-proteccion-civil.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Capturan a tres gestores del VMT: los acusan de exigir $100 a una motociclista</title>
-    <link>https://plumalibre.press/articulos/capturan-tres-gestores-vmt-acusados-exigir-100-dolares-motociclista-los-proceres.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/capturan-tres-gestores-vmt-acusados-exigir-100-dolares-motociclista-los-proceres.html</guid>
-    <description>Según la Policía, le pidieron el dinero para no decomisarle la moto en el bulevar Los Próceres. Como no llevaba efectivo, la hicieron generar un retiro sin tarjeta, y aun así le pusieron una esquela.</description>
-    <category>Social</category>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/gestores-transito-vmt-capturados-cohecho-los-proceres-pnc.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

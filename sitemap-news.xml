@@ -17,6 +17,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://plumalibre.press/articulos/muere-a-los-96-anos-warren-buffett-el-legendario-o.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Muere a los 96 años Warren Buffett, el legendario «Oráculo de Omaha»</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

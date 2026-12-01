@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 01 Dec 2026 19:24:04 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 23:38:43 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</title>
@@ -24,6 +24,15 @@
     <category>Política</category>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000124643.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Muere a los 96 años Warren Buffett, el legendario «Oráculo de Omaha»</title>
+    <link>https://plumalibre.press/articulos/muere-a-los-96-anos-warren-buffett-el-legendario-o.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/muere-a-los-96-anos-warren-buffett-el-legendario-o.html</guid>
+    <description>1 de diciembre de 2026. El legendario inversor y filántropo Warren Buffett, considerado uno de los mayores referentes de la historia financiera mundial, falleció este martes en paz a los 96 años, segú</description>
+    <category>Internacional</category>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000124764.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/bukele-busca-tercer-mandato-inscripcion-tse.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Roberto Aquino se inscribe para buscar la reelección como alcalde de Sonsonate Centro</title>
-    <link>https://plumalibre.press/articulos/roberto-aquino-se-inscribe-reeleccion-alcalde-sonsonate-centro-pdc-2027.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/roberto-aquino-se-inscribe-reeleccion-alcalde-sonsonate-centro-pdc-2027.html</guid>
-    <description>El alcalde llegó este jueves a la oficina del Tribunal Supremo Electoral en Sonsonate, en el último día del plazo, acompañado de una caminata de simpatizantes del PDC.</description>
-    <category>Política</category>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/roberto-aquino-inscripcion-reeleccion-sonsonate-centro-pdc.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

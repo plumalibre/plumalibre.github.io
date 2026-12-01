@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 01 Dec 2026 16:59:29 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 19:24:04 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</title>
@@ -15,6 +15,15 @@
     <category>Política</category>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000124531.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Planilla de diputados en el exterior del FMLN denuncia trabas burocráticas para su inscripción ante el TSE</title>
+    <link>https://plumalibre.press/articulos/planilla-de-diputados-en-el-exterior-del-fmln-denu.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/planilla-de-diputados-en-el-exterior-del-fmln-denu.html</guid>
+    <description>Los integrantes de la planilla de candidatos a diputados por la circunscripción de salvadoreños en el exterior del Frente Farabundo Martí para la Liberación Nacional (FMLN) emitieron este martes 1 de </description>
+    <category>Política</category>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000124643.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/roberto-aquino-inscripcion-reeleccion-sonsonate-centro-pdc.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>La conductora del accidente de Metalío sigue hospitalizada y podría ser operada de la columna</title>
-    <link>https://plumalibre.press/articulos/conductora-accidente-metalio-sigue-hospitalizada-podria-ser-operada-columna.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/conductora-accidente-metalio-sigue-hospitalizada-podria-ser-operada-columna.html</guid>
-    <description>Fuentes con conocimiento del caso aseguran que ya pasó por una cirugía en un brazo. El choque del 8 de noviembre en Acajutla dejó tres fallecidos.</description>
-    <category>Social</category>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/conductora-accidente-metalio-hospitalizada-acajutla.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

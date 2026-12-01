@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Mon, 30 Nov 2026 17:22:27 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 16:59:29 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</title>
+    <link>https://plumalibre.press/articulos/regresan-a-el-salvador-96-de-los-2-500-militares-d.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/regresan-a-el-salvador-96-de-los-2-500-militares-d.html</guid>
+    <description>​Un grupo de 96 efectivos militares salvadoreños que formaban parte del contingente asignado a la misión en Haití retornó voluntariamente al país, según informó este lunes el presidente de El Salvador</description>
+    <category>Política</category>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000124531.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</title>
     <link>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/conductora-accidente-metalio-hospitalizada-acajutla.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Cinco lesionados al caer un camión a una canaleta en Quebrada Española, Izalco</title>
-    <link>https://plumalibre.press/articulos/cinco-lesionados-camion-cae-canaleta-quebrada-espanola-izalco-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/cinco-lesionados-camion-cae-canaleta-quebrada-espanola-izalco-sonsonate.html</guid>
-    <description>Ocurrió la mañana de este jueves 19 de noviembre en la carretera entre San Salvador y Sonsonate. Una persona quedó atrapada en la cabina y fue liberada por los cuerpos de socorro.</description>
-    <category>Social</category>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/accidente-quebrada-espanola-izalco-rescate-proteccion-civil.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

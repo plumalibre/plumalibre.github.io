@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/regresan-a-el-salvador-96-de-los-2-500-militares-d.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -22,38 +30,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Obispos de Centroamérica rechazan los liderazgos autoritarios como salida a las crisis regionales</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/madres-de-movir-obligadas-a-trabajar-en-el-campo-p.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/la-euforia-de-bukele-en-haiti-le-pasa-una-costosa.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>La euforia de Bukele en Haití le pasa una costosa factura política: ¿y ahora qué?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/frijoles-antes-que-chuleton-el-periodista-roberto.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>  ​Frijoles antes que &amp;quot;chuletón&amp;quot;  El periodista Roberto Valencia afirma que rechazó ofertas de trabajo &amp;quot;muy bien pagadas&amp;quot; en el Gobierno para no integrarse a lo que critica</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/estados-unidos-registra-su-mayor-quiebra-bancaria.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</news:title>
     </news:news>
   </url>
 </urlset>

@@ -72,20 +72,4 @@
       <news:title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Pedro Sánchez llama a votar &amp;quot;en masa&amp;quot; para frenar a la derecha y la extrema derecha en España</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/obispos-de-centroamerica-rechazan-los-liderazgos-a.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Obispos de Centroamérica rechazan los liderazgos autoritarios como salida a las crisis regionales</news:title>
-    </news:news>
-  </url>
 </urlset>

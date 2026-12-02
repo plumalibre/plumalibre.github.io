@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 02 Dec 2026 00:34:11 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 01:42:26 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Explosión en cohetería de Izalco deja dos muertos y seis heridos de una misma familia</title>
+    <link>https://plumalibre.press/articulos/explosion-coheteria-izalco-el-sunza-dos-muertos-seis-heridos-misma-familia.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/explosion-coheteria-izalco-el-sunza-dos-muertos-seis-heridos-misma-familia.html</guid>
+    <description>Ocho integrantes de una familia sufrieron quemaduras al estallar la pólvora que se manipulaba en una vivienda de lámina y madera del cantón El Sunza. El propietario y su madre murieron en el hospital de Sonsonate.</description>
+    <category>Social</category>
+    <pubDate>Tue, 01 Dec 2026 19:42:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/explosion-coheteria-el-sunza-izalco-bomberos.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>La canasta oficial calcula $2.45 al día para que coma una persona</title>
     <link>https://plumalibre.press/articulos/canasta-basica-oficial-calcula-245-dolares-al-dia-por-persona.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/dos-soldados-salvadorenos-mueren-haiti-detonacion.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Fueron a rescatar a cuatro y ya murieron tres soldados en Haití</title>
-    <link>https://plumalibre.press/articulos/bukele-no-ha-dicho-nada-dos-soldados-muertos-haiti.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/bukele-no-ha-dicho-nada-dos-soldados-muertos-haiti.html</guid>
-    <description>Un mes después, los cuatro aerotécnicos siguen sin aparecer. De las tres muertes solo hay dos mensajes de pocas líneas.</description>
-    <category>Política</category>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/bukele-no-ha-dicho-nada-soldados-muertos-haiti.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -9,6 +9,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://plumalibre.press/articulos/jueza-frena-deportacion-salvadoreno-gano-millon-loteria-massachusetts.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01T19:48:00-06:00</news:publication_date>
+      <news:title>Jueza frena la deportación del salvadoreño que ganó $1 millón en la lotería</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/explosion-coheteria-izalco-el-sunza-dos-muertos-seis-heridos-misma-familia.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -22,6 +30,14 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-01T18:33:00-06:00</news:publication_date>
       <news:title>La canasta oficial calcula $2.45 al día para que coma una persona</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://plumalibre.press/articulos/se-desploma-el-imperio-cripto-y-financiero-de-dona.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Se desploma el imperio cripto y financiero de Donald Trump en medio de turbulencias bursátiles y mayor escrutinio político</news:title>
     </news:news>
   </url>
   <url>

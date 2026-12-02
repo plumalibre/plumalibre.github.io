@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 02 Dec 2026 01:48:57 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 01:53:22 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Desde la Terminal de Occidente, subcomisionado de la CBP advierte a salvadoreños: «Serán atrapados y deportados»</title>
@@ -15,6 +15,15 @@
     <category>Internacional</category>
     <pubDate>Tue, 01 Dec 2026 19:48:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/ronald-vitiello-cbp-terminal-buses-occidente-san-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Jueza frena la deportación del salvadoreño que ganó $1 millón en la lotería</title>
+    <link>https://plumalibre.press/articulos/jueza-frena-deportacion-salvadoreno-gano-millon-loteria-massachusetts.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/jueza-frena-deportacion-salvadoreno-gano-millon-loteria-massachusetts.html</guid>
+    <description>Una jueza federal de Massachusetts ordenó que Ariel Antonio Velásquez no puede ser deportado ni sacado del estado mientras impugna su detención. Sigue bajo custodia de ICE.</description>
+    <category>Internacional</category>
+    <pubDate>Tue, 01 Dec 2026 19:48:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/salvadoreno-loteria-massachusetts-jueza-frena-deportacion.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Explosión en cohetería de Izalco deja dos muertos y seis heridos de una misma familia</title>
@@ -33,6 +42,15 @@
     <category>Económico</category>
     <pubDate>Tue, 01 Dec 2026 18:33:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/canasta-basica-pupusas-el-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Se desploma el imperio cripto y financiero de Donald Trump en medio de turbulencias bursátiles y mayor escrutinio político</title>
+    <link>https://plumalibre.press/articulos/se-desploma-el-imperio-cripto-y-financiero-de-dona.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/se-desploma-el-imperio-cripto-y-financiero-de-dona.html</guid>
+    <description>El patrimonio financiero del presidente estadounidense Donald Trump y los activos gestionados por sus hijos enfrentan un severo retroceso tras una fuerte caída en los mercados de criptomonedas y tecno</description>
+    <category>Internacional</category>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/aa2ieu7p.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</title>
@@ -258,24 +276,6 @@
     <category>Social</category>
     <pubDate>Sat, 21 Nov 2026 07:33:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/tito-mira-cantante-armenia-hospitalizado-estados-unidos.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Haití anuncia tres cárceles a cargo de una empresa salvadoreña; no informó costo ni financiamiento</title>
-    <link>https://plumalibre.press/articulos/haiti-anuncia-tres-carceles-empresa-salvadorena-no-informo-costo-financiamiento.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/haiti-anuncia-tres-carceles-empresa-salvadorena-no-informo-costo-financiamiento.html</guid>
-    <description>El ministro de Justicia haitiano lo anunció tras visitar el CECOT. No se informó el nombre de la empresa ni quién administrará los penales.</description>
-    <category>Política</category>
-    <pubDate>Sat, 21 Nov 2026 06:37:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/haiti-anuncia-tres-carceles-empresa-salvadorena.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>&amp;quot;Papá, por favor no me mates&amp;quot;: hombre mató a esposa y a sus tres hijos en Florida</title>
-    <link>https://plumalibre.press/articulos/papa-por-favor-no-me-mates-hombre-mato-a-esposa-y.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/papa-por-favor-no-me-mates-hombre-mato-a-esposa-y.html</guid>
-    <description>Tragedia en Florida: padre presuntamente mata a su esposa y a sus tres hijos pequeños antes de suicidarse,Cinco integrantes de una misma familia —una pareja y sus tres hijos de 1, 3 y 5 años— murieron</description>
-    <category>Internacional</category>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000117308.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

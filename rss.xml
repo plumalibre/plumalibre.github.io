@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 01 Dec 2026 23:38:43 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:34:11 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La canasta oficial calcula $2.45 al día para que coma una persona</title>
+    <link>https://plumalibre.press/articulos/canasta-basica-oficial-calcula-245-dolares-al-dia-por-persona.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/canasta-basica-oficial-calcula-245-dolares-al-dia-por-persona.html</guid>
+    <description>La canasta básica urbana llegó a $274.47 en octubre, el precio más alto desde que hay registro. Según la tabla oficial, eso alcanza para unas dos onzas de carne y medio huevo por persona al día.</description>
+    <category>Económico</category>
+    <pubDate>Tue, 01 Dec 2026 18:33:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/canasta-basica-pupusas-el-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</title>
     <link>https://plumalibre.press/articulos/regresan-a-el-salvador-96-de-los-2-500-militares-d.html</link>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/bukele-no-ha-dicho-nada-soldados-muertos-haiti.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Bukele se inscribe para quedarse en el poder hasta 2033</title>
-    <link>https://plumalibre.press/articulos/bukele-busca-tercer-mandato-en-2024-dijo-constitucion-lo-prohibia.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/bukele-busca-tercer-mandato-en-2024-dijo-constitucion-lo-prohibia.html</guid>
-    <description>El presidente inscribió su candidatura para 2027. En 2013 y en 2024 él mismo dijo que la Constitución no lo permitía; la Asamblea la cambió en 2025.</description>
-    <category>Política</category>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/bukele-busca-tercer-mandato-inscripcion-tse.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

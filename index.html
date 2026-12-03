@@ -142,7 +142,7 @@
       (function(){
         var g=document.querySelector('.news-grid');if(!g)return;
         var MES={enero:0,febrero:1,marzo:2,abril:3,mayo:4,junio:5,julio:6,agosto:7,septiembre:8,setiembre:8,octubre:9,noviembre:10,diciembre:11};
-        function fecha(c){var m=c.querySelector('.meta');var t=m?m.textContent.toLowerCase():'';
+        function fecha(c){var m=c.querySelector('.meta');var t=m?((m.title||'')+' '+m.textContent).toLowerCase():'';
           var x=t.match(/(\d{1,2})\s+de\s+([a-z\u00e1\u00e9\u00ed\u00f3\u00fa]+),?\s+(\d{4})/);
           if(!x||MES[x[2]]===undefined)return -1;return Date.UTC(+x[3],MES[x[2]],+x[1]);}
         var cards=[].slice.call(g.querySelectorAll(':scope > article.card'));

@@ -25,7 +25,7 @@ css.textContent=
 ".header.scrolled .pl-gorro{display:none}.pl-gorro{position:absolute;left:-7px;top:-13px;width:30px;height:26px;transform:rotate(-18deg);pointer-events:none}"+
 ".pl-gorro svg{width:100%;height:100%;display:block}"+
 ".pl-cuenta{margin-left:10px;color:#f2c14e;font-weight:600;white-space:nowrap}"+
-"@media(max-width:480px){.pl-cuenta{margin-left:6px;font-size:.92em}}";
+".pl-cuenta .pl-c{display:none}@media(max-width:560px){#fecha{white-space:nowrap}.pl-cuenta{margin-left:6px}.pl-cuenta .pl-l{display:none}.pl-cuenta .pl-c{display:inline}}";
 document.head.appendChild(css);
 function poner(){
  if(document.querySelector(".pl-guirnalda"))return;
@@ -34,7 +34,7 @@ function poner(){
  var lg=document.querySelector("a.logo");
  if(lg){if(getComputedStyle(lg).position==="static")lg.style.position="relative";var s=document.createElement("span");s.className="pl-gorro";s.setAttribute("aria-hidden","true");s.innerHTML=gorro;lg.insertBefore(s,lg.firstChild);}
  var f=document.getElementById("fecha");
- if(f){var c=document.createElement("span");c.className="pl-cuenta";c.textContent=txt;f.parentNode.insertBefore(c,f.nextSibling);}
+ if(f){var c=document.createElement("span");c.className="pl-cuenta";var corto=txt.replace(" días para Navidad"," días").replace(" días para Año Nuevo"," días").replace("Felices fiestas les desea Pluma Libre","Felices fiestas");c.innerHTML="<span class=pl-l></span><span class=pl-c></span>";c.firstChild.textContent=txt;c.lastChild.textContent=corto;f.parentNode.insertBefore(c,f.nextSibling);}
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",poner);else poner();
 }catch(e){}})();

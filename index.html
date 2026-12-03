@@ -224,7 +224,7 @@
       var tabs=[];
       if(sidebar){var t=document.createElement('article');t.className='home-hero-secondary hh-tab-principal';
         t.innerHTML='<div class="thumb"><img src="'+esc(p.src)+'" alt="" loading="lazy"></div><div class="info">'+(p.kicker?'<span class="kicker">'+esc(p.kicker)+'</span>':'')+'<h3><a href="'+esc(p.href)+'">'+esc(p.titulo)+'</a></h3></div>';
-        sidebar.insertBefore(t,sidebar.firstChild);tabs=[t].concat(secs);}
+        sidebar.insertBefore(t,sidebar.firstChild);/* 3-dic-2026: la columna se arma con las MISMAS notas del carrusel; antes quedaban las escritas a mano en agosto. */secs.forEach(function(x){x.remove();});var nuevas=items.slice(1).map(function(it){var s2=document.createElement('article');s2.className='home-hero-secondary';s2.innerHTML='<div class="thumb"><img src="'+esc(it.src)+'" alt="" loading="lazy"></div><div class="info">'+(it.kicker?'<span class="kicker">'+esc(it.kicker)+'</span>':'')+'<h3><a href="'+esc(it.href)+'">'+esc(it.titulo)+'</a></h3></div>';sidebar.appendChild(s2);return s2;});tabs=[t].concat(nuevas);}
       principal.parentNode.replaceChild(car,principal);
       var cur=0,visual=1,timer=null,animando=false,animReset=null,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
       function mover(pos,conAnimacion){track.classList.toggle('is-jumping',!conAnimacion);track.style.transform='translateX(-'+(pos*100)+'%)';

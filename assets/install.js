@@ -1,3 +1,43 @@
+/* Fiestas 2026 (Javier 3-dic): gorrito en el logo, guirnalda bajo el menú y cuenta regresiva en la barra de fecha.
+   Se activa solo del 1-dic al 6-ene (hora de El Salvador); fuera de esas fechas no hace nada. */
+(function(){try{
+var n=new Date(Date.now()-6*3600e3),m=n.getUTCMonth(),d=n.getUTCDate(),y=n.getUTCFullYear();
+if(!(m===11||(m===0&&d<=6)))return;
+function dias(a,b,c){return Math.round((Date.UTC(a,b,c)-Date.UTC(y,m,d))/864e5);}
+var txt;
+if(m===11&&d<24){var k=dias(y,11,25);txt="🎄 Faltan "+k+" días para Navidad";}
+else if(m===11&&d===24)txt="🎄 ¡Mañana es Navidad!";
+else if(m===11&&d===25)txt="🎄 ¡Feliz Navidad!";
+else if(m===11&&d<31){var k2=dias(y+1,0,1);txt="✨ Faltan "+k2+" días para Año Nuevo";}
+else if(m===11)txt="✨ ¡Mañana es Año Nuevo!";
+else if(d===1)txt="✨ ¡Feliz Año Nuevo!";
+else txt="✨ Felices fiestas les desea Pluma Libre";
+var luz=function(x,c){return '<circle cx="'+x+'" cy="13" r="2.6" fill="'+c+'"/>';};
+var g='<svg xmlns="http://www.w3.org/2000/svg" width="120" height="18" viewBox="0 0 120 18">'+
+'<path d="M0 6 Q30 14 60 6 T120 6" stroke="#1f6b3a" stroke-width="6" fill="none" stroke-linecap="round"/>'+
+'<path d="M0 6 Q30 14 60 6 T120 6" stroke="#2f8f4e" stroke-width="2" fill="none" stroke-dasharray="3 4"/>'+
+luz(15,"#d4202c")+luz(45,"#f2c14e")+luz(75,"#d4202c")+luz(105,"#f2c14e")+'</svg>';
+var gorro='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 34"><path d="M4 26 C8 10 22 2 34 8 C30 12 30 18 32 24 Z" fill="#d4202c"/>'+
+'<rect x="2" y="23" width="30" height="8" rx="4" fill="#fff" stroke="#e5e5e5"/><circle cx="34" cy="8" r="4.5" fill="#fff" stroke="#e5e5e5"/></svg>';
+var css=document.createElement("style");
+css.textContent=
+".pl-guirnalda{height:18px;background:url('data:image/svg+xml,"+encodeURIComponent(g)+"') repeat-x center/120px 18px;pointer-events:none}"+
+".logo{position:relative}.pl-gorro{position:absolute;left:-7px;top:-13px;width:30px;height:26px;transform:rotate(-18deg);pointer-events:none}"+
+".pl-gorro svg{width:100%;height:100%;display:block}"+
+".pl-cuenta{margin-left:10px;color:#f2c14e;font-weight:600;white-space:nowrap}"+
+"@media(max-width:480px){.pl-cuenta{margin-left:6px;font-size:.92em}}";
+document.head.appendChild(css);
+function poner(){
+ if(document.querySelector(".pl-guirnalda"))return;
+ var tras=document.querySelector(".section-rail")||document.querySelector("header.header");
+ if(tras){var gu=document.createElement("div");gu.className="pl-guirnalda";gu.setAttribute("aria-hidden","true");tras.parentNode.insertBefore(gu,tras.nextSibling);}
+ var lg=document.querySelector("a.logo");
+ if(lg){var s=document.createElement("span");s.className="pl-gorro";s.setAttribute("aria-hidden","true");s.innerHTML=gorro;lg.insertBefore(s,lg.firstChild);}
+ var f=document.getElementById("fecha");
+ if(f){var c=document.createElement("span");c.className="pl-cuenta";c.textContent=txt;f.parentNode.insertBefore(c,f.nextSibling);}
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",poner);else poner();
+}catch(e){}})();
 // Instalación PWA — agrega un item "📱 Instalar app" al menú dropdown.
 // El item queda oculto hasta que el navegador emite `beforeinstallprompt`
 // (Chrome/Edge desktop+Android). En iOS Safari el evento no existe, así que

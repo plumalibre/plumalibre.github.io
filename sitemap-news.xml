@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/asamblea-autoriza-prestamo-230-millones-vivienda-birf-obligaciones-generales-estado.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-03T06:45:00-06:00</news:publication_date>
+      <news:title>Asamblea autoriza préstamo de $230 millones para vivienda; el decreto permite usar los fondos en otros gastos del Estado</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/nueve-pandilleros-cancha-centro-nahuizalco-condenados-30-anos-prision.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -86,14 +94,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>Muere a los 96 años Warren Buffett, el legendario «Oráculo de Omaha»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</news:title>
     </news:news>
   </url>
 </urlset>

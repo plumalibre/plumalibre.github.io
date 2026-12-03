@@ -43,7 +43,7 @@ var gorro='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 34"><path d="
 '<rect x="2" y="23" width="30" height="8" rx="4" fill="#fff" stroke="#e5e5e5"/><circle cx="34" cy="8" r="4.5" fill="#fff" stroke="#e5e5e5"/></svg>';
 var css=document.createElement("style");
 css.textContent=
-".pl-guirnalda{height:18px;background:url('data:image/svg+xml,"+encodeURIComponent(g)+"') repeat-x center/120px 18px;pointer-events:none}"+
+".pl-guirnalda{display:none;height:18px;background:url('data:image/svg+xml,"+encodeURIComponent(g)+"') repeat-x center/120px 18px;pointer-events:none}"+
 ".header.scrolled .pl-gorro{display:none}.pl-gorro{position:absolute;left:-7px;top:-13px;width:30px;height:26px;transform:rotate(-18deg);pointer-events:none}"+
 ".pl-gorro svg{width:100%;height:100%;display:block}"+
 ".pl-cuenta{margin-left:10px;color:#f2c14e;font-weight:600;white-space:nowrap}"+

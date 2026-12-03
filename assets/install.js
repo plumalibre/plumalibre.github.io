@@ -661,7 +661,7 @@
     trampa.setAttribute('aria-hidden', 'true');
     var enviar = document.createElement('button');
     enviar.type = 'submit'; enviar.className = 'pl-com-enviar'; enviar.textContent = 'Enviar comentario';
-    var aviso = el('p', 'pl-com-aviso', 'Los comentarios se revisan antes de publicarse.');
+    var aviso = el('p', 'pl-com-aviso', 'Tu comentario se publica al instante. Pedimos respeto: los que ofendan se borran.');
     form.appendChild(nombre); form.appendChild(texto); form.appendChild(trampa);
     form.appendChild(enviar); form.appendChild(aviso);
 
@@ -757,7 +757,11 @@
           if(d && d.ok){
             ui.nombre.value = ''; ui.texto.value = '';
             ui.aviso.className = 'pl-com-aviso pl-com-listo';
-            ui.aviso.textContent = 'Gracias. Tu comentario queda en espera: lo publicamos apenas lo revisemos.';
+            ui.aviso.textContent = 'Gracias. Tu comentario ya está publicado.';
+            fetch(API + '/social/estado?slug=' + encodeURIComponent(sl) + '&yo=' + encodeURIComponent(quien))
+              .then(function(r){ return r.json(); })
+              .then(function(e){ if(e && e.ok) pintarComentarios(ui, e.comentarios); })
+              .catch(function(){});
           } else {
             ui.aviso.className = 'pl-com-aviso pl-com-error';
             ui.aviso.textContent = (d && d.error === 'muy_seguido') ? 'Esperá un momento antes de mandar otro.'

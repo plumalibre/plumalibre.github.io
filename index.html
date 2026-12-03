@@ -109,7 +109,8 @@
     <!-- HOME HERO: 1 principal + 4 secundarias.
          Las clases son .home-hero-principal y .home-hero-secondary; el editor las maneja con un selector de 3 estados.
          El script de abajo convierte principal+secundarias en un CARRUSEL (las secundarias hacen de pestañas). Sin JS queda el layout estático. -->
-    <section class="home-hero">
+    <style>.home-hero.hh-cargando .home-hero-grid{visibility:hidden}</style>
+    <section class="home-hero hh-cargando">
       <div class="wrap">
                 <div class="home-hero-grid">
           <article class="home-hero-principal"><div class="img"><img width="900" height="500" src="assets/nota-planton-proveedores.jpg" alt="" loading="eager"></div><div class="body"><span class="kicker">Política</span><h2><a href="articulos/proveedores-uniformes-planton-salvador-del-mundo.html">«Ya tenemos contratos firmados y no los han respaldado»: proveedores de uniformes se plantan frente al Salvador del Mundo</a></h2><p class="meta">Por Pluma Libre · 31 de agosto, 2026</p></div></article>
@@ -262,7 +263,7 @@
       tabs.forEach(function(t,i){t.addEventListener('mouseenter',function(){go(i);parar();});t.addEventListener('mouseleave',andar);
         t.addEventListener('focusin',function(){go(i);parar();});t.addEventListener('focusout',andar);});
       document.addEventListener('visibilitychange',function(){if(document.hidden)parar();else andar();});
-      mover(1,false);marcar();andar();
+      mover(1,false);marcar();andar();var hs=document.querySelector(".home-hero");if(hs)hs.classList.remove("hh-cargando");
     }
     // Se arma con el DOM listo porque en automatico necesita las notas del grid,
     // que en el HTML viene mas abajo. Mientras tanto se ve el hero estatico, que
@@ -272,7 +273,7 @@
       window.cfgHero=cfgHero;
       function lanzar(){if(lanzado)return;lanzado=true;armarHomeHero();}
       function conDom(fn){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fn,{once:true});else fn();}
-      var reserva=setTimeout(function(){conDom(lanzar);},900);
+      var reserva=setTimeout(function(){conDom(lanzar);},900);setTimeout(function(){var hs=document.querySelector('.home-hero');if(hs)hs.classList.remove('hh-cargando');},3000);
       fetch('menu.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(cfg){
         var c=cfg&&cfg.carrusel;
         if(c){

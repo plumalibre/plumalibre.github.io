@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/capturan-ebrio-armado-conductor-accidente-mujer-muerta-carretera-la-herradura.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T06:00:00-06:00</news:publication_date>
+      <news:title>Capturan ebrio y armado al conductor del accidente que dejó una mujer muerta en la carretera a La Herradura</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/motociclista-25-anos-grave-embestido-camioneta-bulevar-las-palmeras-sonzacate.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

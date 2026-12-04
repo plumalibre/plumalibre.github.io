@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 04 Dec 2026 02:11:43 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 02:43:16 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Bukele: «Acabamos de empezar»; los cuatro técnicos salvadoreños cumplen 46 días desaparecidos en Haití</title>
+    <link>https://plumalibre.press/articulos/bukele-acabamos-de-empezar-carrefour-haiti-cuatro-tecnicos-46-dias-desaparecidos.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/bukele-acabamos-de-empezar-carrefour-haiti-cuatro-tecnicos-46-dias-desaparecidos.html</guid>
+    <description>Fuerzas salvadoreñas y haitianas desembarcaron por mar en Carrefour y tomaron una central eléctrica y el cuartel de la Guardia Costera. De los técnicos de aviación emboscados el 18 de octubre solo se ha encontrado el vehículo calcinado.</description>
+    <category>Internacional</category>
+    <pubDate>Thu, 03 Dec 2026 20:42:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/desembarco-carrefour-haiti-fuerzas-salvadorenas.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Hombre queda con golpes en la cabeza tras ser agredido cerca del puente Sensunapán, en Sonsonate</title>
     <link>https://plumalibre.press/articulos/hombre-golpes-cabeza-agredido-cerca-puente-sensunapan-sonsonate.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Mon, 23 Nov 2026 13:01:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/repartidor-moto-semiamputacion-pierna-sonzacate-comandos.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Entregan en cajas de cartón las pertenencias del teniente muerto en Haití</title>
-    <link>https://plumalibre.press/articulos/entregan-cajas-carton-pertenencias-teniente-muerto-haiti-olocuilta.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/entregan-cajas-carton-pertenencias-teniente-muerto-haiti-olocuilta.html</guid>
-    <description>Un video de la entrega a la familia de Cristian Daniel Santos Palacios, en Olocuilta, circula en redes y ha generado críticas. Este domingo fue sepultado con honores militares.</description>
-    <category>Social</category>
-    <pubDate>Sun, 22 Nov 2026 21:37:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/entregan-cajas-pertenencias-teniente-haiti-olocuilta.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

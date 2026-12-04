@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 04 Dec 2026 02:43:16 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:30:17 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Motociclista de 25 años queda grave tras ser embestido por una camioneta en Sonzacate</title>
+    <link>https://plumalibre.press/articulos/motociclista-25-anos-grave-embestido-camioneta-bulevar-las-palmeras-sonzacate.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/motociclista-25-anos-grave-embestido-camioneta-bulevar-las-palmeras-sonzacate.html</guid>
+    <description>La camioneta salió de la calle del cementerio y se incorporó de forma brusca al bulevar Las Palmeras, a la altura de Ágape. El joven fue trasladado al Seguro Social de Sonsonate.</description>
+    <category>Social</category>
+    <pubDate>Fri, 04 Dec 2026 04:30:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/motociclista-grave-camioneta-bulevar-las-palmeras-sonzacate.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Bukele: «Acabamos de empezar»; los cuatro técnicos salvadoreños cumplen 46 días desaparecidos en Haití</title>
     <link>https://plumalibre.press/articulos/bukele-acabamos-de-empezar-carrefour-haiti-cuatro-tecnicos-46-dias-desaparecidos.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Mon, 23 Nov 2026 17:17:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/sepelio-cabo-emerson-zepeda-atiquizaya-haiti.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Repartidor en moto sufre la semiamputación de una pierna en accidente en Sonzacate</title>
-    <link>https://plumalibre.press/articulos/repartidor-moto-semiamputacion-pierna-accidente-sonzacate-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/repartidor-moto-semiamputacion-pierna-accidente-sonzacate-sonsonate.html</guid>
-    <description>Ocurrió la noche de este domingo 22 de noviembre en la carretera de Sonsonate hacia Santa Ana, cerca de la entrada al CEGA. Fue llevado al Hospital Jorge Mazzini.</description>
-    <category>Social</category>
-    <pubDate>Mon, 23 Nov 2026 13:01:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/repartidor-moto-semiamputacion-pierna-sonzacate-comandos.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/motociclista-25-anos-grave-embestido-camioneta-bulevar-las-palmeras-sonzacate.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-04T04:30:00-06:00</news:publication_date>
+      <news:title>Motociclista de 25 años queda grave tras ser embestido por una camioneta en Sonzacate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/bukele-acabamos-de-empezar-carrefour-haiti-cuatro-tecnicos-46-dias-desaparecidos.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -46,70 +54,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Diputada Maricela Villatoro presenta dos propuestas sobre pensiones y critica el uso estatal de los fondos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/subcomisionado-cbp-terminal-occidente-salvadorenos-caravanas-atrapados-deportados.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01T19:48:00-06:00</news:publication_date>
-      <news:title>Desde la Terminal de Occidente, subcomisionado de la CBP advierte a salvadoreños: «Serán atrapados y deportados»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/jueza-frena-deportacion-salvadoreno-gano-millon-loteria-massachusetts.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01T19:48:00-06:00</news:publication_date>
-      <news:title>Jueza frena la deportación del salvadoreño que ganó $1 millón en la lotería</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/explosion-coheteria-izalco-el-sunza-dos-muertos-seis-heridos-misma-familia.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01T19:42:00-06:00</news:publication_date>
-      <news:title>Explosión en cohetería de Izalco deja dos muertos y seis heridos de una misma familia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/canasta-basica-oficial-calcula-245-dolares-al-dia-por-persona.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01T18:33:00-06:00</news:publication_date>
-      <news:title>La canasta oficial calcula $2.45 al día para que coma una persona</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/se-desploma-el-imperio-cripto-y-financiero-de-dona.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Se desploma el imperio cripto y financiero de Donald Trump en medio de turbulencias bursátiles y mayor escrutinio político</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/regresan-a-el-salvador-96-de-los-2-500-militares-d.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Regresan a El Salvador 96 de los 2,500 militares desplegados en Haití, informa el presidente Bukele</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/planilla-de-diputados-en-el-exterior-del-fmln-denu.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Planilla de diputados en el exterior del FMLN denuncia trabas burocráticas para su inscripción ante el TSE</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/muere-a-los-96-anos-warren-buffett-el-legendario-o.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Muere a los 96 años Warren Buffett, el legendario «Oráculo de Omaha»</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/hombre-golpes-cabeza-agredido-cerca-puente-sensunapan-sonsonate.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-03T20:11:00-06:00</news:publication_date>
+      <news:title>Hombre queda con golpes en la cabeza tras ser agredido cerca del puente Sensunapán, en Sonsonate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/asamblea-autoriza-prestamo-230-millones-vivienda-birf-obligaciones-generales-estado.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

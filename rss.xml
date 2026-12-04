@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 03 Dec 2026 12:45:31 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 02:11:43 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Hombre queda con golpes en la cabeza tras ser agredido cerca del puente Sensunapán, en Sonsonate</title>
+    <link>https://plumalibre.press/articulos/hombre-golpes-cabeza-agredido-cerca-puente-sensunapan-sonsonate.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/hombre-golpes-cabeza-agredido-cerca-puente-sensunapan-sonsonate.html</guid>
+    <description>Socorristas de Comandos de Salvamento lo estabilizaron en el lugar y lo trasladaron a un centro asistencial con un traumatismo en la parte posterior de la cabeza y múltiples laceraciones.</description>
+    <category>Social</category>
+    <pubDate>Thu, 03 Dec 2026 20:11:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/hombre-agredido-puente-sensunapan-sonsonate.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Asamblea autoriza préstamo de $230 millones para vivienda; el decreto permite usar los fondos en otros gastos del Estado</title>
     <link>https://plumalibre.press/articulos/asamblea-autoriza-prestamo-230-millones-vivienda-birf-obligaciones-generales-estado.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Sun, 22 Nov 2026 21:37:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/entregan-cajas-pertenencias-teniente-haiti-olocuilta.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Dilber Morales se retira de la contienda por la alcaldía de Acajutla</title>
-    <link>https://plumalibre.press/articulos/dilber-morales-se-retira-contienda-alcaldia-acajutla-sonsonate-oeste.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/dilber-morales-se-retira-contienda-alcaldia-acajutla-sonsonate-oeste.html</guid>
-    <description>El aspirante de Fuerza Solidaria anunció que no participará en las elecciones de 2027. Dijo que tiene proyectos a los que debe dedicar tiempo.</description>
-    <category>Política</category>
-    <pubDate>Sun, 22 Nov 2026 15:42:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/dilber-morales-se-retira-alcaldia-acajutla.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

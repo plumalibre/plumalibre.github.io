@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/asamblea-prorroga-2028-suspension-embargos-creditos-cafe-fec-ficafe.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T05:00:00-06:00</news:publication_date>
+      <news:title>Caficultores con deudas del FEC y FICAFE no podrán ser embargados hasta 2028</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/copa-del-rey-dieciseisavos-real-avila-real-madrid-zaragoza-barcelona-horarios-el-salvador.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -54,30 +62,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-03T06:45:00-06:00</news:publication_date>
       <news:title>Asamblea autoriza préstamo de $230 millones para vivienda; el decreto permite usar los fondos en otros gastos del Estado</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/nueve-pandilleros-cancha-centro-nahuizalco-condenados-30-anos-prision.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T20:02:00-06:00</news:publication_date>
-      <news:title>Nueve pandilleros de la cancha Centro de Nahuizalco, condenados a 30 años de prisión</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/seno-guadalupe-maestra-nahuizalco-fallece-atropellada-motociclista-sonsonate.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02T15:24:00-06:00</news:publication_date>
-      <news:title>«Seño Guadalupe», maestra de Nahuizalco, fallece tras ser atropellada por un motociclista en Sonsonate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/diputada-maricela-villatoro-presenta-dos-propuesta.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Diputada Maricela Villatoro presenta dos propuestas sobre pensiones y critica el uso estatal de los fondos</news:title>
     </news:news>
   </url>
 </urlset>

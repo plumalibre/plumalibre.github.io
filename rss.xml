@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 05 Dec 2026 17:08:57 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 18:12:13 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>El bitcoin se desploma a su nivel más bajo en dos años; los bitcoins de El Salvador valen $246 millones menos que hace un mes</title>
+    <link>https://plumalibre.press/articulos/bitcoin-cae-44000-reservas-gobierno-el-salvador-valen-248-millones-menos.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/bitcoin-cae-44000-reservas-gobierno-el-salvador-valen-248-millones-menos.html</guid>
+    <description>La criptomoneda cotiza en unos $44,000 tras perder el 41 % en un mes, en medio del temor a que la inteligencia artificial logre romper su cifrado. El Gobierno salvadoreño tiene 7,855 bitcoins y los sigue sumando.</description>
+    <category>Económico</category>
+    <pubDate>Sat, 05 Dec 2026 12:11:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/cajero-bitcoin-el-zonte-el-salvador-archivo.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Dengue: 8,197 casos sospechosos en 2026 y 6 de cada 10 son niños y adolescentes; así está Sonsonate</title>
     <link>https://plumalibre.press/articulos/dengue-8197-casos-sospechosos-ninos-adolescentes-mapa-minsal-sonsonate.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Fri, 27 Nov 2026 23:27:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/accidente-el-canelo-sonsonate-pick-up-cuneta-bomberos.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>El Salvador, el país de Centroamérica al que Estados Unidos más le niega la visa</title>
-    <link>https://plumalibre.press/articulos/el-salvador-pais-centroamerica-estados-unidos-mas-niega-visa.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/el-salvador-pais-centroamerica-estados-unidos-mas-niega-visa.html</guid>
-    <description>Estados Unidos rechazó el 58 % de las visas de turista pedidas por salvadoreños en 2025, según el Departamento de Estado. El jueves, Bukele saludó «a todos mis amigos en Estados Unidos».</description>
-    <category>Política</category>
-    <pubDate>Fri, 27 Nov 2026 16:25:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/bukele-trump-despacho-oval-visas-salvadorenos.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

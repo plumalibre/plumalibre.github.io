@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/bitcoin-cae-44000-reservas-gobierno-el-salvador-valen-248-millones-menos.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T12:11:00-06:00</news:publication_date>
+      <news:title>El bitcoin se desploma a su nivel más bajo en dos años; los bitcoins de El Salvador valen $246 millones menos que hace un mes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/dengue-8197-casos-sospechosos-ninos-adolescentes-mapa-minsal-sonsonate.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

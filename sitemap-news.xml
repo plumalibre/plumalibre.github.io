@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/semifinales-apertura-2026-inter-tecla-firpo-fas-metapan-horarios-agenda-fin-de-semana.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-05T06:15:00-06:00</news:publication_date>
+      <news:title>Hoy se abren las semifinales: Inter Tecla–Firpo a las 6:00 y FAS–Metapán a las 8:00 p. m.</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/asamblea-prorroga-2028-suspension-embargos-creditos-cafe-fec-ficafe.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

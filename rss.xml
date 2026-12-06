@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 05 Dec 2026 18:12:13 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 06 Dec 2026 03:59:39 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Capturan a joven señalado de subirse a los techos para espiar a sus vecinas mientras se bañaban en Sonsonate</title>
+    <link>https://plumalibre.press/articulos/capturan-joven-espiar-vecinas-techos-colonia-sensunapan-sonsonate-centro.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/capturan-joven-espiar-vecinas-techos-colonia-sensunapan-sonsonate-centro.html</guid>
+    <description>Habitantes de la colonia Sensunapán, en Sonsonate Centro, lo retuvieron cuando bajaba del techo de una casa y lo entregaron a la Policía. Será procesado por acoso sexual.</description>
+    <category>Social</category>
+    <pubDate>Sat, 05 Dec 2026 21:59:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/captura-acoso-sexual-colonia-sensunapan-sonsonate.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>El bitcoin se desploma a su nivel más bajo en dos años; los bitcoins de El Salvador valen $246 millones menos que hace un mes</title>
     <link>https://plumalibre.press/articulos/bitcoin-cae-44000-reservas-gobierno-el-salvador-valen-248-millones-menos.html</link>
@@ -267,15 +276,6 @@
     <category>Economía</category>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122519.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Joven de 15 años es trasladado en helicóptero tras accidente que dejó ocho lesionados en El Canelo</title>
-    <link>https://plumalibre.press/articulos/joven-15-anos-trasladado-helicoptero-accidente-ocho-lesionados-el-canelo-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/joven-15-anos-trasladado-helicoptero-accidente-ocho-lesionados-el-canelo-sonsonate.html</guid>
-    <description>Ocurrió la tarde de este viernes 27 de noviembre en la carretera de Sonsonate hacia Los Naranjos. En el pick-up viajaban trabajadores de la construcción.</description>
-    <category>Social</category>
-    <pubDate>Fri, 27 Nov 2026 23:27:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/accidente-el-canelo-sonsonate-pick-up-cuneta-bomberos.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

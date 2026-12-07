@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Mon, 07 Dec 2026 16:00:47 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 18:25:22 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Izalco jugará la final de la Liga de Ascenso ante Independiente de San Vicente</title>
+    <link>https://plumalibre.press/articulos/ad-izalco-final-liga-de-ascenso-copa-fox-independiente-san-vicente-magico-gonzalez.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/ad-izalco-final-liga-de-ascenso-copa-fox-independiente-san-vicente-magico-gonzalez.html</guid>
+    <description>Los izalqueños enfrentarán a Independiente de San Vicente el domingo 13 de diciembre en el estadio Mágico González. Los izalqueños eliminaron a 11 Municipal por ventaja deportiva.</description>
+    <category>Deportes</category>
+    <pubDate>Mon, 07 Dec 2026 12:25:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/ad-izalco-aficion-final-liga-de-ascenso.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Gobierno de Sheinbaum anuncia incremento del 10.5 % al salario mínimo general tras reforma de jornada laboral</title>
     <link>https://plumalibre.press/articulos/gobierno-de-sheinbaum-anuncia-incremento-del-10-5.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122553.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>La euforia de Bukele en Haití le pasa una costosa factura política: ¿y ahora qué?</title>
-    <link>https://plumalibre.press/articulos/la-euforia-de-bukele-en-haiti-le-pasa-una-costosa.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/la-euforia-de-bukele-en-haiti-le-pasa-una-costosa.html</guid>
-    <description>Un artículo de opinión publicado el pasado 25 de noviembre por el analista Ociel Alí López en el medio internacional RT señala que el despliegue militar de El Salvador en Haití atraviesa su momento má</description>
-    <category>Internacional</category>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000122845.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

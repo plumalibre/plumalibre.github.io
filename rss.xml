@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Mon, 07 Dec 2026 04:37:21 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 16:00:47 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Gobierno de Sheinbaum anuncia incremento del 10.5 % al salario mínimo general tras reforma de jornada laboral</title>
+    <link>https://plumalibre.press/articulos/gobierno-de-sheinbaum-anuncia-incremento-del-10-5.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/gobierno-de-sheinbaum-anuncia-incremento-del-10-5.html</guid>
+    <description>​Ciudad de México.— La presidenta de México, Claudia Sheinbaum, anunció un incremento del 10.5 % al salario mínimo general y del 5 % para la Zona Libre de la Frontera Norte. De acuerdo con el informe </description>
+    <category>Internacional</category>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000127891.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Amnistía Internacional cuestiona el gasto en salud en El Salvador: clínicas cerradas y menos médicos por habitante</title>
     <link>https://plumalibre.press/articulos/amnistia-internacional-cuestiona-el-gasto-en-salud.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122845.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>  ​Frijoles antes que &amp;quot;chuletón&amp;quot;  El periodista Roberto Valencia afirma que rechazó ofertas de trabajo &amp;quot;muy bien pagadas&amp;quot; en el Gobierno para no integrarse a lo que critica</title>
-    <link>https://plumalibre.press/articulos/frijoles-antes-que-chuleton-el-periodista-roberto.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/frijoles-antes-que-chuleton-el-periodista-roberto.html</guid>
-    <description>En un video difundido en su canal de YouTube, Crónicas Guanacas, el periodista salvadoreño Roberto Valencia aseguró que le han ofrecido puestos de trabajo &amp;quot;muy bien pagados&amp;quot; dentro del Gobierno, pero </description>
-    <category>Opinión</category>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000122939.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

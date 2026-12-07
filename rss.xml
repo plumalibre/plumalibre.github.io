@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 06 Dec 2026 20:23:19 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 04:37:21 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Amnistía Internacional cuestiona el gasto en salud en El Salvador: clínicas cerradas y menos médicos por habitante</title>
+    <link>https://plumalibre.press/articulos/amnistia-internacional-cuestiona-el-gasto-en-salud.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/amnistia-internacional-cuestiona-el-gasto-en-salud.html</guid>
+    <description>A pesar de que el presupuesto de salud se duplicó en la última década y se convirtió en el segundo rubro más grande del gasto público, el número de médicos por cada 10,000 habitantes disminuyó y aumen</description>
+    <category>Internacional</category>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000127748.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Capturan a joven señalado de subirse a los techos para espiar a sus vecinas mientras se bañaban en Sonsonate</title>
     <link>https://plumalibre.press/articulos/capturan-joven-espiar-vecinas-techos-colonia-sensunapan-sonsonate-centro.html</link>
@@ -267,15 +276,6 @@
     <category>Opinión</category>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122939.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>ESTADOS UNIDOS REGISTRA SU MAYOR QUIEBRA BANCARIA EN MÁS DE DOS AÑOS TRAS EL CIERRE DEL UNITED FIDELITY BANK</title>
-    <link>https://plumalibre.press/articulos/estados-unidos-registra-su-mayor-quiebra-bancaria.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/estados-unidos-registra-su-mayor-quiebra-bancaria.html</guid>
-    <description>​El sistema financiero estadounidense enfrentó este viernes un nuevo sacudón tras el cierre oficial del United Fidelity Bank, una entidad con sede en Indiana. La medida representa la mayor quiebra ban</description>
-    <category>Economía</category>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000122519.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

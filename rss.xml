@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Mon, 07 Dec 2026 18:32:13 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 14:25:06 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Mayorga: programa de Cancillería ha facilitado hasta 20,000 visas de trabajo temporal en Estados Unidos</title>
+    <link>https://plumalibre.press/articulos/milena-mayorga-cancilleria-20000-visas-trabajo-temporal-estados-unidos.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/milena-mayorga-cancilleria-20000-visas-trabajo-temporal-estados-unidos.html</guid>
+    <description>La embajadora en Washington dijo que las visas H-2A y H-2B son para hotelería, construcción, agricultura y limpieza. En 2025, Estados Unidos rechazó el 58.22 % de las visas de turista pedidas por salvadoreños, según el Departamento de Estado.</description>
+    <category>Política</category>
+    <pubDate>Tue, 08 Dec 2026 08:24:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/milena-mayorga-visas-trabajo-temporal-washington.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Izalco va a la final, pero aunque gane no subirá a Primera</title>
     <link>https://plumalibre.press/articulos/ad-izalco-final-liga-de-ascenso-copa-fox-independiente-san-vicente-magico-gonzalez.html</link>
@@ -267,15 +276,6 @@
     <category>Religión</category>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000123522.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>MADRES DE MOVIR OBLIGADAS A TRABAJAR EN EL CAMPO PARA LLEVAR UN PAQUETE A SUS HIJOS INOCENTES EN LAS CÁRCELES DEL RÉGIMEN</title>
-    <link>https://plumalibre.press/articulos/madres-de-movir-obligadas-a-trabajar-en-el-campo-p.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/madres-de-movir-obligadas-a-trabajar-en-el-campo-p.html</guid>
-    <description>Integrantes del Movimiento de Víctimas del Régimen (MOVIR) en El Salvador informaron que diversas madres de personas detenidas durante el régimen de excepción recurren a labores agrícolas para reunir </description>
-    <category>Social</category>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000122553.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

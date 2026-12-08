@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 08 Dec 2026 15:32:16 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 16:31:06 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>«Soy culpable»: acusado de apuñalar a joven salvadoreña mientras corría en Nueva York</title>
+    <link>https://plumalibre.press/articulos/soy-culpable-acusado-apunalar-joven-salvadorena-katie-suarez-corria-nueva-york.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/soy-culpable-acusado-apunalar-joven-salvadorena-katie-suarez-corria-nueva-york.html</guid>
+    <description>Sayed Mohassib, de 27 años, fue acusado de asesinato en segundo grado por la Fiscalía de Brooklyn. Katie Suárez, de 28, fue apuñalada en el cuello mientras corría el 30 de octubre.</description>
+    <category>Internacional</category>
+    <pubDate>Tue, 08 Dec 2026 10:30:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/katie-suarez-corredora-salvadorena-brooklyn.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Mayorga: programa de Cancillería ha facilitado hasta 20,000 visas de trabajo temporal en Estados Unidos</title>
     <link>https://plumalibre.press/articulos/milena-mayorga-cancilleria-20000-visas-trabajo-temporal-estados-unidos.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000123791.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Pedro Sánchez llama a votar &amp;quot;en masa&amp;quot; para frenar a la derecha y la extrema derecha en España</title>
-    <link>https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/pedro-sanchez-llama-a-votar-en-masa-para-frenar-a.html</guid>
-    <description>El presidente del Gobierno español y candidato socialista a la reelección, Pedro Sánchez, llamó este domingo a los ciudadanos a votar &amp;quot;en masa&amp;quot; durante la jornada de elecciones generales anticipadas e</description>
-    <category>Internacional</category>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000122962.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 08 Dec 2026 14:25:06 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 15:32:16 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Mayorga: programa de Cancillería ha facilitado hasta 20,000 visas de trabajo temporal en Estados Unidos</title>
@@ -15,6 +15,15 @@
     <category>Política</category>
     <pubDate>Tue, 08 Dec 2026 08:24:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/milena-mayorga-visas-trabajo-temporal-washington.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Familiares de 4 salvadoreños desaparecidos en Rusia aún sin respuesta de cancillería </title>
+    <link>https://plumalibre.press/articulos/familiares-de-4-salvadorenos-desaparecidos-en-rusi.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/familiares-de-4-salvadorenos-desaparecidos-en-rusi.html</guid>
+    <description>Persiste el silencio oficial: familiares de salvadoreños reclutados en Rusia denuncian falta de respuestas de Cancillería  ​A casi un año de haber reportado los primeros casos de engaño y reclutamient</description>
+    <category>Social</category>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000128448.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Izalco va a la final, pero aunque gane no subirá a Primera</title>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000122962.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Obispos de Centroamérica rechazan los liderazgos autoritarios como salida a las crisis regionales</title>
-    <link>https://plumalibre.press/articulos/obispos-de-centroamerica-rechazan-los-liderazgos-a.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/obispos-de-centroamerica-rechazan-los-liderazgos-a.html</guid>
-    <description>El Secretariado Episcopal de América Central (Sedac) concluye su 84.ª Asamblea en Costa Rica con un llamado a defender la democracia, el medioambiente y a los sectores más vulnerables.  ​Los liderazgo</description>
-    <category>Religión</category>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000123522.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

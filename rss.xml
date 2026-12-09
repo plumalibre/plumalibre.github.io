@@ -5,8 +5,26 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 09 Dec 2026 05:12:40 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 05:13:23 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
+    <link>https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</guid>
+    <description>El Ministerio de Medio Ambiente prevé vientos del norte desde el jueves 10 hasta la madrugada del sábado 12, con madrugadas frescas y tardes cálidas.</description>
+    <category>Social</category>
+    <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/vientos-nortes-rafagas-60-kmh-diciembre-el-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Gasolina baja $0.16 tras cinco quincenas sin cambios</title>
+    <link>https://plumalibre.press/articulos/gasolina-baja-016-cinco-quincenas-sin-cambios-precios-8-al-21-diciembre.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/gasolina-baja-016-cinco-quincenas-sin-cambios-precios-8-al-21-diciembre.html</guid>
+    <description>La gasolina superior queda en $4.97 y la regular en $4.64 en la zona central hasta el 21 de diciembre, según la Dirección General de Energía, Hidrocarburos y Minas.</description>
+    <category>Económico</category>
+    <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/gasolina-baja-016-precios-8-al-21-diciembre-el-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Asamblea aprueba $515 millones en deuda para el presupuesto 2027</title>
     <link>https://plumalibre.press/articulos/asamblea-aprueba-515-millones-deuda-titulos-valores-presupuesto-2027.html</link>
@@ -33,6 +51,15 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 23:11:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/air-europa-vuelo-directo-san-salvador-madrid-18-diciembre.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>«Cada vez más cerca»: así avanza el estadio que construye China</title>
+    <link>https://plumalibre.press/articulos/cada-vez-mas-cerca-asi-avanza-nuevo-estadio-nacional-que-construye-china.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/cada-vez-mas-cerca-asi-avanza-nuevo-estadio-nacional-que-construye-china.html</guid>
+    <description>La Embajada de China publicó nuevas fotos aéreas del Estadio Nacional, con capacidad para 50,000 personas. Según el contrato, la entrega es en julio de 2027.</description>
+    <category>Deportes</category>
+    <pubDate>Tue, 08 Dec 2026 23:13:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/nuevo-estadio-nacional-el-salvador-china-avance-diciembre.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Manuel Gil encabeza la planilla del FMLN a diputados por Sonsonate</title>
@@ -249,33 +276,6 @@
     <category>Internacional</category>
     <pubDate>Tue, 01 Dec 2026 19:48:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/ronald-vitiello-cbp-terminal-buses-occidente-san-salvador.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Jueza frena la deportación del salvadoreño que ganó $1 millón en la lotería</title>
-    <link>https://plumalibre.press/articulos/jueza-frena-deportacion-salvadoreno-gano-millon-loteria-massachusetts.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/jueza-frena-deportacion-salvadoreno-gano-millon-loteria-massachusetts.html</guid>
-    <description>Una jueza federal de Massachusetts ordenó que Ariel Antonio Velásquez no puede ser deportado ni sacado del estado mientras impugna su detención. Sigue bajo custodia de ICE.</description>
-    <category>Internacional</category>
-    <pubDate>Tue, 01 Dec 2026 19:48:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/salvadoreno-loteria-massachusetts-jueza-frena-deportacion.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Explosión en cohetería de Izalco deja dos muertos y seis heridos de una misma familia</title>
-    <link>https://plumalibre.press/articulos/explosion-coheteria-izalco-el-sunza-dos-muertos-seis-heridos-misma-familia.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/explosion-coheteria-izalco-el-sunza-dos-muertos-seis-heridos-misma-familia.html</guid>
-    <description>Ocho integrantes de una familia sufrieron quemaduras al estallar la pólvora que se manipulaba en una vivienda de lámina y madera del cantón El Sunza. El propietario y su madre murieron en el hospital de Sonsonate.</description>
-    <category>Social</category>
-    <pubDate>Tue, 01 Dec 2026 19:42:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/explosion-coheteria-el-sunza-izalco-bomberos.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>La canasta oficial calcula $2.45 al día para que coma una persona</title>
-    <link>https://plumalibre.press/articulos/canasta-basica-oficial-calcula-245-dolares-al-dia-por-persona.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/canasta-basica-oficial-calcula-245-dolares-al-dia-por-persona.html</guid>
-    <description>La canasta básica urbana llegó a $274.47 en octubre, el precio más alto desde que hay registro. Según la tabla oficial, eso alcanza para unas dos onzas de carne y medio huevo por persona al día.</description>
-    <category>Económico</category>
-    <pubDate>Tue, 01 Dec 2026 18:33:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/canasta-basica-pupusas-el-salvador.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

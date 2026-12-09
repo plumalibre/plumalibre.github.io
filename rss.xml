@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 09 Dec 2026 05:13:23 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:07:28 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
@@ -51,6 +51,15 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 23:11:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/air-europa-vuelo-directo-san-salvador-madrid-18-diciembre.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Casi mil buses dejarían de circular en enero, advierten transportistas</title>
+    <link>https://plumalibre.press/articulos/transportistas-advierten-casi-mil-buses-dejaran-circular-enero-2027.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/transportistas-advierten-casi-mil-buses-dejaran-circular-enero-2027.html</guid>
+    <description>La Mesa Nacional de Transporte dice que 987 unidades cumplen su vida útil y que los dueños no tienen dinero para cambiarlas. Calculan que 400,000 usuarios se quedarían sin bus. Piden que el presidente intervenga.</description>
+    <category>Económico</category>
+    <pubDate>Wed, 09 Dec 2026 09:07:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/transporte-publico-987-unidades-dejaran-circular-enero-2027.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>«Cada vez más cerca»: así avanza el estadio que construye China</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000125408.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Desde la Terminal de Occidente, subcomisionado de la CBP advierte a salvadoreños: «Serán atrapados y deportados»</title>
-    <link>https://plumalibre.press/articulos/subcomisionado-cbp-terminal-occidente-salvadorenos-caravanas-atrapados-deportados.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/subcomisionado-cbp-terminal-occidente-salvadorenos-caravanas-atrapados-deportados.html</guid>
-    <description>Ronald Vitiello, subcomisionado interino de Aduanas y Protección Fronteriza de Estados Unidos, dijo que en las últimas semanas algunas personas salieron a unirse a caravanas en la frontera entre Guatemala y México.</description>
-    <category>Internacional</category>
-    <pubDate>Tue, 01 Dec 2026 19:48:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/ronald-vitiello-cbp-terminal-buses-occidente-san-salvador.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

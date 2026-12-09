@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 09 Dec 2026 03:59:34 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 04:54:52 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Manuel Gil encabeza la planilla del FMLN a diputados por Sonsonate</title>
+    <link>https://plumalibre.press/articulos/manuel-gil-encabeza-planilla-fmln-diputados-sonsonate-elecciones-2027.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/manuel-gil-encabeza-planilla-fmln-diputados-sonsonate-elecciones-2027.html</guid>
+    <description>El partido quedó inscrito en el Tribunal Supremo Electoral con cinco candidatos propietarios y sus suplentes para las elecciones legislativas de 2027.</description>
+    <category>Política</category>
+    <pubDate>Tue, 08 Dec 2026 22:54:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/fmln-planilla-diputados-sonsonate-2027-tse.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>«Hártensela»: diputada lleva agua sucia a la Asamblea tras rechazo a ley del agua</title>
     <link>https://plumalibre.press/articulos/hartensela-claudia-ortiz-agua-sucia-asamblea-rechazo-ley-del-agua.html</link>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000124643.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Muere a los 96 años Warren Buffett, el legendario «Oráculo de Omaha»</title>
-    <link>https://plumalibre.press/articulos/muere-a-los-96-anos-warren-buffett-el-legendario-o.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/muere-a-los-96-anos-warren-buffett-el-legendario-o.html</guid>
-    <description>1 de diciembre de 2026. El legendario inversor y filántropo Warren Buffett, considerado uno de los mayores referentes de la historia financiera mundial, falleció este martes en paz a los 96 años, segú</description>
-    <category>Internacional</category>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000124764.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

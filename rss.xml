@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 08 Dec 2026 16:31:06 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:59:34 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>«Hártensela»: diputada lleva agua sucia a la Asamblea tras rechazo a ley del agua</title>
+    <link>https://plumalibre.press/articulos/hartensela-claudia-ortiz-agua-sucia-asamblea-rechazo-ley-del-agua.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/hartensela-claudia-ortiz-agua-sucia-asamblea-rechazo-ley-del-agua.html</guid>
+    <description>La propuesta de Claudia Ortiz, de VAMOS, y una moción de Marcela Villatoro, de ARENA, sobre la falta de agua en comunidades no obtuvieron los votos para pasar a comisión.</description>
+    <category>Política</category>
+    <pubDate>Tue, 08 Dec 2026 21:59:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/claudia-ortiz-agua-sucia-asamblea-ley-agua-potable.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>«Soy culpable»: acusado de apuñalar a joven salvadoreña mientras corría en Nueva York</title>
     <link>https://plumalibre.press/articulos/soy-culpable-acusado-apunalar-joven-salvadorena-katie-suarez-corria-nueva-york.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000124764.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Arranca en La Haya el juicio contra Rodrigo Duterte por presuntos crímenes de lesa humanidad en relación con su «guerra contra las drogas».  El expresidente filipino se ha declarado &amp;quot;no culpable&amp;quot;.</title>
-    <link>https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/arranca-en-la-haya-el-juicio-contra-rodrigo-dutert.html</guid>
-    <description>El expresidente de Filipinas, Rodrigo Duterte, se declaró este lunes «no culpable de los tres cargos» de crímenes de lesa humanidad que le imputa la Corte Penal Internacional (CPI), durante la audienc</description>
-    <category>Internacional</category>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000123791.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

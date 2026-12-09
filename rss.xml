@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 09 Dec 2026 16:08:04 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 18:40:33 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
@@ -51,6 +51,15 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 23:11:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/air-europa-vuelo-directo-san-salvador-madrid-18-diciembre.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>A Walter Bolaños le faltaban cuatro días para cumplir 25 años</title>
+    <link>https://plumalibre.press/articulos/walter-bolanos-faltaban-cuatro-dias-cumplir-25-anos-accidente-estadio-sonsonate.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/walter-bolanos-faltaban-cuatro-dias-cumplir-25-anos-accidente-estadio-sonsonate.html</guid>
+    <description>El joven falleció en la madrugada de este miércoles, cuando su motocicleta chocó contra un camión cisterna estacionado frente al estadio Ana Mercedes Campos, en Sonsonate. Su madre lo despidió con un mensaje público.</description>
+    <category>Social</category>
+    <pubDate>Wed, 09 Dec 2026 12:40:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/walter-bolanos-accidente-estadio-ana-mercedes-campos-sonsonate.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Casi mil buses dejarían de circular en enero, advierten transportistas</title>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Wed, 02 Dec 2026 20:02:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/pandilleros-cancha-centro-nahuizalco-condenados.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>«Seño Guadalupe», maestra de Nahuizalco, fallece tras ser atropellada por un motociclista en Sonsonate</title>
-    <link>https://plumalibre.press/articulos/seno-guadalupe-maestra-nahuizalco-fallece-atropellada-motociclista-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/seno-guadalupe-maestra-nahuizalco-fallece-atropellada-motociclista-sonsonate.html</guid>
-    <description>La docente, de 57 años, fue atropellada la noche del martes en la carretera de Sonsonate a Acajutla y murió esta madrugada en el Hospital Jorge Mazzini.</description>
-    <category>Social</category>
-    <pubDate>Wed, 02 Dec 2026 15:24:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/maestra-marta-guadalupe-gomez-jule-nahuizalco.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -41,6 +41,14 @@
     </news:news>
   </url>
   <url>
+    <loc>https://plumalibre.press/articulos/walter-bolanos-faltaban-cuatro-dias-cumplir-25-anos-accidente-estadio-sonsonate.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-09T12:40:00-06:00</news:publication_date>
+      <news:title>A Walter Bolaños le faltaban cuatro días para cumplir 25 años</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/transportistas-advierten-casi-mil-buses-dejaran-circular-enero-2027.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

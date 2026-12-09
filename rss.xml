@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 09 Dec 2026 15:07:28 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 15:08:15 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
@@ -60,6 +60,15 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 09:07:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/transporte-publico-987-unidades-dejaran-circular-enero-2027.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Salvadoreño detenido por ICE en su cita de migración: partidarios de Trump piden su liberación</title>
+    <link>https://plumalibre.press/articulos/republicanos-arkansas-piden-liberar-salvadoreno-gerardo-hernandez-detenido-ice.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/republicanos-arkansas-piden-liberar-salvadoreno-gerardo-hernandez-detenido-ice.html</guid>
+    <description>Gerardo Hernández, de 31 años, llegó a Estados Unidos a los 7. Fue detenido el 30 de noviembre en una cita de inmigración, cuando tramitaba su residencia. ICE lo llama «extranjero ilegal criminal».</description>
+    <category>Internacional</category>
+    <pubDate>Wed, 09 Dec 2026 09:07:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/gerardo-hernandez-salvadoreno-detenido-ice-arkansas.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>«Cada vez más cerca»: así avanza el estadio que construye China</title>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Wed, 02 Dec 2026 15:24:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/maestra-marta-guadalupe-gomez-jule-nahuizalco.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Diputada Maricela Villatoro presenta dos propuestas sobre pensiones y critica el uso estatal de los fondos</title>
-    <link>https://plumalibre.press/articulos/diputada-maricela-villatoro-presenta-dos-propuesta.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/diputada-maricela-villatoro-presenta-dos-propuesta.html</guid>
-    <description>​La diputada Maricela Villatoro informó a través de su cuenta oficial en la red social X que presentó dos iniciativas enfocadas en el sistema de pensiones en El Salvador, orientadas a modificar las re</description>
-    <category>Política</category>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000125408.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 09 Dec 2026 18:48:08 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:00:32 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
@@ -78,6 +78,15 @@
     <category>Internacional</category>
     <pubDate>Wed, 09 Dec 2026 09:07:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/gerardo-hernandez-salvadoreno-detenido-ice-arkansas.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Padres de la salvadoreña Celeste Rivas retiran demanda civil contra el cantante D4vd para enfocarse en el proceso penal</title>
+    <link>https://plumalibre.press/articulos/padres-de-la-salvadorena-celeste-rivas-retiran-dem.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/padres-de-la-salvadorena-celeste-rivas-retiran-dem.html</guid>
+    <description>Los padres de Celeste Rivas Hernández, la adolescente de 14 años de origen salvadoreño asesinada en Estados Unidos, solicitaron formalmente el retiro de la demanda civil que mantenían contra el cantan</description>
+    <category>Internacional</category>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/celeste-rivas-2.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>«Cada vez más cerca»: así avanza el estadio que construye China</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Thu, 03 Dec 2026 06:45:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/asamblea-prestamo-birf-230-millones-vivienda-votacion.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Nueve pandilleros de la cancha Centro de Nahuizalco, condenados a 30 años de prisión</title>
-    <link>https://plumalibre.press/articulos/nueve-pandilleros-cancha-centro-nahuizalco-condenados-30-anos-prision.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/nueve-pandilleros-cancha-centro-nahuizalco-condenados-30-anos-prision.html</guid>
-    <description>Otros dos integrantes de la 18 Sureños, que cobraban extorsiones y vigilaban a la Policía para la estructura, recibieron 20 años. Los 11 fueron capturados en Sonsonate entre 2022 y 2023.</description>
-    <category>Social</category>
-    <pubDate>Wed, 02 Dec 2026 20:02:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/pandilleros-cancha-centro-nahuizalco-condenados.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

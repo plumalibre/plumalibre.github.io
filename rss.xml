@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 10 Dec 2026 04:00:32 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 23:21:55 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Sacan de agenda la jornada laboral de 11 horas</title>
+    <link>https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</guid>
+    <description>El Consejo Superior del Trabajo acordó por unanimidad que la propuesta de trabajar cuatro días de 11 horas deja de estar en sus discusiones. La jornada sigue siendo de ocho horas diarias y 44 semanales.</description>
+    <category>Económico</category>
+    <pubDate>Thu, 10 Dec 2026 17:21:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/consejo-superior-trabajo-jornada-11-horas-rolando-castro.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
     <link>https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Thu, 03 Dec 2026 20:11:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/hombre-agredido-puente-sensunapan-sonsonate.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Asamblea autoriza préstamo de $230 millones para vivienda; el decreto permite usar los fondos en otros gastos del Estado</title>
-    <link>https://plumalibre.press/articulos/asamblea-autoriza-prestamo-230-millones-vivienda-birf-obligaciones-generales-estado.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/asamblea-autoriza-prestamo-230-millones-vivienda-birf-obligaciones-generales-estado.html</guid>
-    <description>El préstamo con el BIRF, del Grupo Banco Mundial, se aprobó con dispensa de trámite, 57 votos a favor y uno en contra, sin intervenciones en el pleno.</description>
-    <category>Política</category>
-    <pubDate>Thu, 03 Dec 2026 06:45:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/asamblea-prestamo-birf-230-millones-vivienda-votacion.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

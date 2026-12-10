@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T17:21:00-06:00</news:publication_date>
+      <news:title>Sacan de agenda la jornada laboral de 11 horas</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -118,22 +126,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Familiares de 4 salvadoreños desaparecidos en Rusia aún sin respuesta de cancillería </news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/ad-izalco-final-liga-de-ascenso-copa-fox-independiente-san-vicente-magico-gonzalez.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07T12:31:00-06:00</news:publication_date>
-      <news:title>Izalco va a la final, pero aunque gane no subirá a Primera</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/gobierno-de-sheinbaum-anuncia-incremento-del-10-5.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Gobierno de Sheinbaum anuncia incremento del 10.5 % al salario mínimo general tras reforma de jornada laboral</news:title>
     </news:news>
   </url>
 </urlset>

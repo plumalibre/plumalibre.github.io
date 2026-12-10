@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 10 Dec 2026 23:21:55 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 23:26:34 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Capturan a hombre de 58 años acusado de privar de libertad a una adolescente en Izalco</title>
+    <link>https://plumalibre.press/articulos/capturan-izalco-hombre-58-anos-acusado-privar-libertad-adolescente-san-isidro.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/capturan-izalco-hombre-58-anos-acusado-privar-libertad-adolescente-san-isidro.html</guid>
+    <description>Rigoberto Mira Sánchez fue detenido en el cantón San Isidro. Según la víctima, de 15 años, la acosaba desde hacía meses y esta vez la llevó a la fuerza a un lugar solitario.</description>
+    <category>Social</category>
+    <pubDate>Thu, 10 Dec 2026 17:26:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/captura-izalco-san-isidro-rigoberto-mira-sanchez.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Sacan de agenda la jornada laboral de 11 horas</title>
     <link>https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Thu, 03 Dec 2026 20:42:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/desembarco-carrefour-haiti-fuerzas-salvadorenas.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Hombre queda con golpes en la cabeza tras ser agredido cerca del puente Sensunapán, en Sonsonate</title>
-    <link>https://plumalibre.press/articulos/hombre-golpes-cabeza-agredido-cerca-puente-sensunapan-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/hombre-golpes-cabeza-agredido-cerca-puente-sensunapan-sonsonate.html</guid>
-    <description>Socorristas de Comandos de Salvamento lo estabilizaron en el lugar y lo trasladaron a un centro asistencial con un traumatismo en la parte posterior de la cabeza y múltiples laceraciones.</description>
-    <category>Social</category>
-    <pubDate>Thu, 03 Dec 2026 20:11:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/hombre-agredido-puente-sensunapan-sonsonate.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

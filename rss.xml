@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 04:31:37 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 04:40:11 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>EE. UU. termina el 11 de diciembre el permiso de reunificación familiar para salvadoreños, guatemaltecos y hondureños</title>
+    <link>https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</guid>
+    <description>Quienes entraron con el FRP y no tengan una solicitud de residencia pendiente recibirán un aviso de USCIS: tendrán 60 días para salir si no cuentan con otra base legal para quedarse.</description>
+    <category>Internacional</category>
+    <pubDate>Thu, 10 Dec 2026 22:39:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/fin-permiso-reunificacion-familiar-frp-joseph-edlow-uscis.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>TSE pondrá la foto del DUI de los candidatos en las papeletas; Manuel Gil lo llama «otra manipulación»</title>
     <link>https://plumalibre.press/articulos/tse-foto-dui-candidatos-papeletas-2027-manuel-gil-otra-manipulacion.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Fri, 04 Dec 2026 06:00:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/accidente-carretera-la-herradura-mujer-muerta-conductor-capturado.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Motociclista de 25 años queda grave tras ser embestido por una camioneta en Sonzacate</title>
-    <link>https://plumalibre.press/articulos/motociclista-25-anos-grave-embestido-camioneta-bulevar-las-palmeras-sonzacate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/motociclista-25-anos-grave-embestido-camioneta-bulevar-las-palmeras-sonzacate.html</guid>
-    <description>La camioneta salió de la calle del cementerio y se incorporó de forma brusca al bulevar Las Palmeras, a la altura de Ágape. El joven fue trasladado al Seguro Social de Sonsonate.</description>
-    <category>Social</category>
-    <pubDate>Fri, 04 Dec 2026 04:30:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/motociclista-grave-camioneta-bulevar-las-palmeras-sonzacate.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

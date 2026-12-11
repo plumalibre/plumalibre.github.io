@@ -5,8 +5,26 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 21:49:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 21:50:22 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Protestan frente a la Embajada de El Salvador en Washington contra el régimen de excepción</title>
+    <link>https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</guid>
+    <description>Más de 100 organizaciones firmaron una carta que pide el fin del régimen. En San Salvador, madres de detenidos hicieron una vigilia frente a la Universidad de El Salvador.</description>
+    <category>Política</category>
+    <pubDate>Fri, 11 Dec 2026 15:50:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/protesta-embajada-el-salvador-washington-regimen-excepcion.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Nueve salvadoreños detenidos por ICE terminaron deportados en África: «Un tormento»</title>
+    <link>https://plumalibre.press/articulos/nueve-salvadorenos-deportados-africa-republica-centroafricana-bangui-ice-maryland.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/nueve-salvadorenos-deportados-africa-republica-centroafricana-bangui-ice-maryland.html</guid>
+    <description>Ocho hombres y una mujer, la mayoría vecinos de Maryland, fueron dejados en Bangui, capital de la República Centroafricana. Varios tenían casos migratorios abiertos, según N+ Univision.</description>
+    <category>Internacional</category>
+    <pubDate>Fri, 11 Dec 2026 15:49:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/salvadorenos-deportados-africa-bangui-republica-centroafricana.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Embajada de EE. UU.: el TPS sigue para los salvadoreños hasta nuevo aviso</title>
     <link>https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</link>
@@ -258,24 +276,6 @@
     <category>Internacional</category>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000127891.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Amnistía Internacional cuestiona el gasto en salud en El Salvador: clínicas cerradas y menos médicos por habitante</title>
-    <link>https://plumalibre.press/articulos/amnistia-internacional-cuestiona-el-gasto-en-salud.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/amnistia-internacional-cuestiona-el-gasto-en-salud.html</guid>
-    <description>A pesar de que el presupuesto de salud se duplicó en la última década y se convirtió en el segundo rubro más grande del gasto público, el número de médicos por cada 10,000 habitantes disminuyó y aumen</description>
-    <category>Internacional</category>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000127748.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Capturan a joven señalado de subirse a los techos para espiar a sus vecinas mientras se bañaban en Sonsonate</title>
-    <link>https://plumalibre.press/articulos/capturan-joven-espiar-vecinas-techos-colonia-sensunapan-sonsonate-centro.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/capturan-joven-espiar-vecinas-techos-colonia-sensunapan-sonsonate-centro.html</guid>
-    <description>Habitantes de la colonia Sensunapán, en Sonsonate Centro, lo retuvieron cuando bajaba del techo de una casa y lo entregaron a la Policía. Será procesado por acoso sexual.</description>
-    <category>Social</category>
-    <pubDate>Sat, 05 Dec 2026 21:59:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/captura-acoso-sexual-colonia-sensunapan-sonsonate.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

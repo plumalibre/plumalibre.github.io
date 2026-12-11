@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 06:05:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 21:42:46 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Estados Unidos pone fin a los programas de reunificación familiar para siete países de América Latina y el Caribe, incluyendo a El Salvador </title>
@@ -15,6 +15,15 @@
     <category>Internacional</category>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000130458.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Denuncian hambre, torturas y aislamiento en la nueva megaprisión de Costa Rica inspirada en el modelo de Bukele</title>
+    <link>https://plumalibre.press/articulos/denuncian-hambre-torturas-y-aislamiento-en-la-nuev.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/denuncian-hambre-torturas-y-aislamiento-en-la-nuev.html</guid>
+    <description>​Una inspección preliminar de la Fiscalía halló posibles indicios de violaciones a los derechos humanos dentro del recinto penitenciario, mientras las autoridades defienden el régimen de estricta cont</description>
+    <category>Internacional</category>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000130678.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>8,955 niños estadounidenses sufrieron la detención de su padre o madre salvadoreño, según Brookings</title>
@@ -267,15 +276,6 @@
     <category>Deportes</category>
     <pubDate>Sat, 05 Dec 2026 06:15:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/fas-celebra-play-in-platense-semifinal-apertura-2026.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Caficultores con deudas del FEC y FICAFE no podrán ser embargados hasta 2028</title>
-    <link>https://plumalibre.press/articulos/asamblea-prorroga-2028-suspension-embargos-creditos-cafe-fec-ficafe.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/asamblea-prorroga-2028-suspension-embargos-creditos-cafe-fec-ficafe.html</guid>
-    <description>La Asamblea Legislativa amplió otra vez la ley que frena los embargos a productores que deben al Fondo de Emergencia para el Café y al FICAFE. La protección vencía el 1 de enero de 2027.</description>
-    <category>Económico</category>
-    <pubDate>Sat, 05 Dec 2026 05:00:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/cosecha-cafe-el-salvador-archivo.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

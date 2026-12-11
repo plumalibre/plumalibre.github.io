@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 10 Dec 2026 23:26:34 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 04:31:37 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>TSE pondrá la foto del DUI de los candidatos en las papeletas; Manuel Gil lo llama «otra manipulación»</title>
+    <link>https://plumalibre.press/articulos/tse-foto-dui-candidatos-papeletas-2027-manuel-gil-otra-manipulacion.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/tse-foto-dui-candidatos-papeletas-2027-manuel-gil-otra-manipulacion.html</guid>
+    <description>El candidato del FMLN en Sonsonate publicó la foto de su DUI, sin lentes. ARENA y FPS también cuestionaron la disposición, anunciada el 9 de diciembre.</description>
+    <category>Política</category>
+    <pubDate>Thu, 10 Dec 2026 22:31:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/manuel-gil-foto-dui-papeleta-2027.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Capturan a hombre de 58 años acusado de privar de libertad a una adolescente en Izalco</title>
     <link>https://plumalibre.press/articulos/capturan-izalco-hombre-58-anos-acusado-privar-libertad-adolescente-san-isidro.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Fri, 04 Dec 2026 04:30:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/motociclista-grave-camioneta-bulevar-las-palmeras-sonzacate.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Bukele: «Acabamos de empezar»; los cuatro técnicos salvadoreños cumplen 46 días desaparecidos en Haití</title>
-    <link>https://plumalibre.press/articulos/bukele-acabamos-de-empezar-carrefour-haiti-cuatro-tecnicos-46-dias-desaparecidos.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/bukele-acabamos-de-empezar-carrefour-haiti-cuatro-tecnicos-46-dias-desaparecidos.html</guid>
-    <description>Fuerzas salvadoreñas y haitianas desembarcaron por mar en Carrefour y tomaron una central eléctrica y el cuartel de la Guardia Costera. De los técnicos de aviación emboscados el 18 de octubre solo se ha encontrado el vehículo calcinado.</description>
-    <category>Internacional</category>
-    <pubDate>Thu, 03 Dec 2026 20:42:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/desembarco-carrefour-haiti-fuerzas-salvadorenas.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

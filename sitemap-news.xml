@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11T15:48:00-06:00</news:publication_date>
+      <news:title>Embajada de EE. UU.: el TPS sigue para los salvadoreños hasta nuevo aviso</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

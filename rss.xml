@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 21:47:17 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 21:49:01 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Embajada de EE. UU.: el TPS sigue para los salvadoreños hasta nuevo aviso</title>
+    <link>https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</guid>
+    <description>«Si esto cambia, vamos a anunciarlo», dijo el vocero Timothy Brown. El programa venció el 9 de septiembre y todavía no hay una prórroga oficial.</description>
+    <category>Internacional</category>
+    <pubDate>Fri, 11 Dec 2026 15:48:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/timothy-brown-vocero-embajada-eeuu-tps-salvadorenos.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Izalco juega la final el domingo a las 5 p. m.: así se compran los boletos</title>
     <link>https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Sat, 05 Dec 2026 21:59:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/captura-acoso-sexual-colonia-sensunapan-sonsonate.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>El bitcoin se desploma a su nivel más bajo en dos años; los bitcoins de El Salvador valen $246 millones menos que hace un mes</title>
-    <link>https://plumalibre.press/articulos/bitcoin-cae-44000-reservas-gobierno-el-salvador-valen-248-millones-menos.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/bitcoin-cae-44000-reservas-gobierno-el-salvador-valen-248-millones-menos.html</guid>
-    <description>La criptomoneda cotiza en unos $44,000 tras perder el 41 % en un mes, en medio del temor a que la inteligencia artificial logre romper su cifrado. El Gobierno salvadoreño tiene 7,855 bitcoins y los sigue sumando.</description>
-    <category>Económico</category>
-    <pubDate>Sat, 05 Dec 2026 12:11:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/cajero-bitcoin-el-zonte-el-salvador-archivo.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

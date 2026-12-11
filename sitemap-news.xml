@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-10T22:41:00-06:00</news:publication_date>
+      <news:title>Expertos de la ONU advierten que el juicio masivo a más de 500 del Barrio 18 pone en riesgo el proceso justo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 04:40:11 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 04:42:05 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Expertos de la ONU advierten que el juicio masivo a más de 500 del Barrio 18 pone en riesgo el proceso justo</title>
+    <link>https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</guid>
+    <description>Cuatro relatores especiales y el Grupo de Trabajo sobre Desapariciones Forzadas pidieron evaluar las pruebas de cada acusado: «Nadie debería ser condenado únicamente por sus tatuajes», dijeron.</description>
+    <category>Política</category>
+    <pubDate>Thu, 10 Dec 2026 22:41:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/onu-juicio-masivo-barrio-18-el-salvador-efe.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>EE. UU. termina el 11 de diciembre el permiso de reunificación familiar para salvadoreños, guatemaltecos y hondureños</title>
     <link>https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Fri, 04 Dec 2026 14:24:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/concepcion-de-ataco-corte-de-luz-10-diciembre.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Capturan ebrio y armado al conductor del accidente que dejó una mujer muerta en la carretera a La Herradura</title>
-    <link>https://plumalibre.press/articulos/capturan-ebrio-armado-conductor-accidente-mujer-muerta-carretera-la-herradura.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/capturan-ebrio-armado-conductor-accidente-mujer-muerta-carretera-la-herradura.html</guid>
-    <description>Eddie Gutiérrez Zacarías intentó huir tras el choque entre una camioneta y un camión en el que viajaban miembros de una iglesia evangélica, según la PNC y Comandos de Salvamento.</description>
-    <category>Social</category>
-    <pubDate>Fri, 04 Dec 2026 06:00:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/accidente-carretera-la-herradura-mujer-muerta-conductor-capturado.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

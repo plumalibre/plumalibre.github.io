@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 21:42:46 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 21:46:59 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Viento tumba poste sobre una moto frente al parque de Salcoatitán</title>
+    <link>https://plumalibre.press/articulos/salcoatitan-vientos-derriban-poste-motocicleta-frente-parque-cierre-calle.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/salcoatitan-vientos-derriban-poste-motocicleta-frente-parque-cierre-calle.html</guid>
+    <description>Los fuertes vientos de la madrugada dañaron dos postes de líneas eléctricas primarias. La alcaldía cerró el paso de vehículos y peatones en la zona mientras AES CLESA hace las reparaciones.</description>
+    <category>Social</category>
+    <pubDate>Fri, 11 Dec 2026 15:46:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/salcoatitan-poste-caido-motocicleta-vientos-parque.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Estados Unidos pone fin a los programas de reunificación familiar para siete países de América Latina y el Caribe, incluyendo a El Salvador </title>
     <link>https://plumalibre.press/articulos/estados-unidos-pone-fin-a-los-programas-de-reunifi.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Sat, 05 Dec 2026 11:08:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/zancudo-aedes-aegypti-dengue-archivo.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Hoy se abren las semifinales: Inter Tecla–Firpo a las 6:00 y FAS–Metapán a las 8:00 p. m.</title>
-    <link>https://plumalibre.press/articulos/semifinales-apertura-2026-inter-tecla-firpo-fas-metapan-horarios-agenda-fin-de-semana.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/semifinales-apertura-2026-inter-tecla-firpo-fas-metapan-horarios-agenda-fin-de-semana.html</guid>
-    <description>Firpo, líder de la fase regular, recibe al Inter Tecla en Las Delicias, y FAS abre la serie ante Isidro Metapán en el Quiteño. Además, Barcelona y Real Madrid. Todo, en hora de El Salvador.</description>
-    <category>Deportes</category>
-    <pubDate>Sat, 05 Dec 2026 06:15:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/fas-celebra-play-in-platense-semifinal-apertura-2026.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

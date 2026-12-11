@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/estados-unidos-pone-fin-a-los-programas-de-reunifi.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-11</news:publication_date>
+      <news:title>Estados Unidos pone fin a los programas de reunificación familiar para siete países de América Latina y el Caribe, incluyendo a El Salvador </news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/8955-ninos-estadounidenses-detencion-padres-salvadorenos-brookings.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -118,54 +126,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-09</news:publication_date>
       <news:title>Padres de la salvadoreña Celeste Rivas retiran demanda civil contra el cantante D4vd para enfocarse en el proceso penal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/cada-vez-mas-cerca-asi-avanza-nuevo-estadio-nacional-que-construye-china.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-08T23:13:00-06:00</news:publication_date>
-      <news:title>«Cada vez más cerca»: así avanza el estadio que construye China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/manuel-gil-encabeza-planilla-fmln-diputados-sonsonate-elecciones-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-08T22:54:00-06:00</news:publication_date>
-      <news:title>Manuel Gil encabeza la planilla del FMLN a diputados por Sonsonate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/hartensela-claudia-ortiz-agua-sucia-asamblea-rechazo-ley-del-agua.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-08T21:59:00-06:00</news:publication_date>
-      <news:title>«Hártensela»: diputada lleva agua sucia a la Asamblea tras rechazo a ley del agua</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/soy-culpable-acusado-apunalar-joven-salvadorena-katie-suarez-corria-nueva-york.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-08T10:30:00-06:00</news:publication_date>
-      <news:title>«Soy culpable»: acusado de apuñalar a joven salvadoreña mientras corría en Nueva York</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/milena-mayorga-cancilleria-20000-visas-trabajo-temporal-estados-unidos.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-08T08:24:00-06:00</news:publication_date>
-      <news:title>Mayorga: programa de Cancillería ha facilitado hasta 20,000 visas de trabajo temporal en Estados Unidos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/familiares-de-4-salvadorenos-desaparecidos-en-rusi.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-08</news:publication_date>
-      <news:title>Familiares de 4 salvadoreños desaparecidos en Rusia aún sin respuesta de cancillería </news:title>
     </news:news>
   </url>
 </urlset>

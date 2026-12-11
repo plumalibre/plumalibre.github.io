@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 04:42:05 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 04:45:26 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>8,955 niños estadounidenses sufrieron la detención de su padre o madre salvadoreño, según Brookings</title>
+    <link>https://plumalibre.press/articulos/8955-ninos-estadounidenses-detencion-padres-salvadorenos-brookings.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/8955-ninos-estadounidenses-detencion-padres-salvadorenos-brookings.html</guid>
+    <description>El estudio cubre desde el regreso de Donald Trump, en enero de 2025, hasta julio de 2026. Otros 6,592 menores estadounidenses vieron deportado a al menos uno de sus padres salvadoreños.</description>
+    <category>Internacional</category>
+    <pubDate>Thu, 10 Dec 2026 22:45:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/ninos-estadounidenses-padres-salvadorenos-detenidos-brookings-dhs.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Expertos de la ONU advierten que el juicio masivo a más de 500 del Barrio 18 pone en riesgo el proceso justo</title>
     <link>https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</link>
@@ -267,15 +276,6 @@
     <category>Deportes</category>
     <pubDate>Fri, 04 Dec 2026 14:32:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/copa-del-rey-dieciseisavos-aficion-real-avila.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Ataco se queda sin luz el jueves 10 de diciembre, de 8:00 a. m. a 4:30 p. m.</title>
-    <link>https://plumalibre.press/articulos/corte-luz-concepcion-de-ataco-jueves-10-diciembre.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/corte-luz-concepcion-de-ataco-jueves-10-diciembre.html</guid>
-    <description>AES CLESA suspenderá el servicio durante ocho horas y media en el centro de Concepción de Ataco y en los cantones Los Tablones, San José, El Naranjito y El Limo.</description>
-    <category>Social</category>
-    <pubDate>Fri, 04 Dec 2026 14:24:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/concepcion-de-ataco-corte-de-luz-10-diciembre.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

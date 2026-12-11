@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 21:46:59 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 21:47:17 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Izalco juega la final el domingo a las 5 p. m.: así se compran los boletos</title>
+    <link>https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</guid>
+    <description>AD Izalco y Independiente de San Vicente definen el campeón de la Copa FOX en el Mágico González. Hay boletos en los kioscos de TodoTicket y la taquilla del estadio abre a las 12 del mediodía.</description>
+    <category>Deportes</category>
+    <pubDate>Fri, 11 Dec 2026 15:47:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/izalco-final-copa-fox-boletos-jugadores-indes.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Viento tumba poste sobre una moto frente al parque de Salcoatitán</title>
     <link>https://plumalibre.press/articulos/salcoatitan-vientos-derriban-poste-motocicleta-frente-parque-cierre-calle.html</link>
@@ -267,15 +276,6 @@
     <category>Económico</category>
     <pubDate>Sat, 05 Dec 2026 12:11:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/cajero-bitcoin-el-zonte-el-salvador-archivo.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Dengue: 8,197 casos sospechosos en 2026 y 6 de cada 10 son niños y adolescentes; así está Sonsonate</title>
-    <link>https://plumalibre.press/articulos/dengue-8197-casos-sospechosos-ninos-adolescentes-mapa-minsal-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/dengue-8197-casos-sospechosos-ninos-adolescentes-mapa-minsal-sonsonate.html</guid>
-    <description>El tablero oficial del Ministerio de Salud registra 108 casos confirmados y 5 muertes. La familia de un niño de 12 años de San Vicente denuncia que no lo trataron a tiempo; Salud anunció una auditoría.</description>
-    <category>Social</category>
-    <pubDate>Sat, 05 Dec 2026 11:08:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/zancudo-aedes-aegypti-dengue-archivo.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

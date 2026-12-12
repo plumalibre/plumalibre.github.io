@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/administracion-trump-deporta-a-salvadorenos-reside.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>Administración Trump deporta a salvadoreños residentes en Maryland hacia África</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -102,78 +110,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-10T17:21:00-06:00</news:publication_date>
       <news:title>Sacan de agenda la jornada laboral de 11 horas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T23:12:00-06:00</news:publication_date>
-      <news:title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/gasolina-baja-016-cinco-quincenas-sin-cambios-precios-8-al-21-diciembre.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T23:12:00-06:00</news:publication_date>
-      <news:title>Gasolina baja $0.16 tras cinco quincenas sin cambios</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/asamblea-aprueba-515-millones-deuda-titulos-valores-presupuesto-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T23:12:00-06:00</news:publication_date>
-      <news:title>Asamblea aprueba $515 millones en deuda para el presupuesto 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/21-anos-carcel-wilfredo-hernandez-violar-nina-10-anos-ahuachapan.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T23:12:00-06:00</news:publication_date>
-      <news:title>21 años de cárcel por violar a una niña de 10 años en Ahuachapán</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/air-europa-vuelo-directo-san-salvador-madrid-desde-18-diciembre.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T23:11:00-06:00</news:publication_date>
-      <news:title>Desde el 18 de diciembre: vuelo directo de San Salvador a Madrid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/walter-bolanos-faltaban-cuatro-dias-cumplir-25-anos-accidente-estadio-sonsonate.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T12:47:00-06:00</news:publication_date>
-      <news:title>A Walter Bolaños le faltaban cuatro días para cumplir 25 años</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/transportistas-advierten-casi-mil-buses-dejaran-circular-enero-2027.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T10:07:00-06:00</news:publication_date>
-      <news:title>Casi mil buses dejarían de circular en enero, advierten transportistas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/republicanos-arkansas-piden-liberar-salvadoreno-gerardo-hernandez-detenido-ice.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09T09:07:00-06:00</news:publication_date>
-      <news:title>Salvadoreño detenido por ICE en su cita de migración: partidarios de Trump piden su liberación</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/padres-de-la-salvadorena-celeste-rivas-retiran-dem.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Padres de la salvadoreña Celeste Rivas retiran demanda civil contra el cantante D4vd para enfocarse en el proceso penal</news:title>
     </news:news>
   </url>
 </urlset>

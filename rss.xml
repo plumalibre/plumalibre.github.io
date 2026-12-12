@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Fri, 11 Dec 2026 21:50:22 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 14:14:21 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Administración Trump deporta a salvadoreños residentes en Maryland hacia África</title>
+    <link>https://plumalibre.press/articulos/administracion-trump-deporta-a-salvadorenos-reside.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/administracion-trump-deporta-a-salvadorenos-reside.html</guid>
+    <description>Un grupo de inmigrantes salvadoreños que residían en el estado de Maryland denunció haber sido deportado por las autoridades migratorias de Estados Unidos hacia la República Centroafricana sin notific</description>
+    <category>Internacional</category>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000130870.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Protestan frente a la Embajada de El Salvador en Washington contra el régimen de excepción</title>
     <link>https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</link>
@@ -267,15 +276,6 @@
     <category>Deportes</category>
     <pubDate>Mon, 07 Dec 2026 12:31:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/ad-izalco-aficion-final-liga-de-ascenso.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Gobierno de Sheinbaum anuncia incremento del 10.5 % al salario mínimo general tras reforma de jornada laboral</title>
-    <link>https://plumalibre.press/articulos/gobierno-de-sheinbaum-anuncia-incremento-del-10-5.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/gobierno-de-sheinbaum-anuncia-incremento-del-10-5.html</guid>
-    <description>​Ciudad de México.— La presidenta de México, Claudia Sheinbaum, anunció un incremento del 10.5 % al salario mínimo general y del 5 % para la Zona Libre de la Frontera Norte. De acuerdo con el informe </description>
-    <category>Internacional</category>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000127891.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

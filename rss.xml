@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 13 Dec 2026 04:58:55 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 05:06:49 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Gobierno pide a la CIDH no admitir el caso de Génesis, la bebé que estuvo presa en Izalco</title>
@@ -15,6 +15,15 @@
     <category>Política</category>
     <pubDate>Sun, 13 Dec 2026 22:58:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/abuela-bebe-genesis-tumba-regimen-excepcion-cidh.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Condenan a 50 pandilleros de Juayúa y Salcoatitán a penas de hasta 60 años de cárcel</title>
+    <link>https://plumalibre.press/articulos/condenan-50-pandilleros-juayua-salcoatitan-penas-hasta-60-anos.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/condenan-50-pandilleros-juayua-salcoatitan-penas-hasta-60-anos.html</guid>
+    <description>El Tribunal Tercero contra el Crimen Organizado de Santa Ana impuso penas de entre 25 y 60 años a integrantes de una clica que operaba en Sonsonate Norte.</description>
+    <category>Social</category>
+    <pubDate>Sat, 12 Dec 2026 23:06:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/condenados-clica-juayua-salcoatitan-centros-judiciales.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Daniel Vigil y Harold Rivera, los dos conductores que perdieron la vida en el desvío de Atecozol</title>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Tue, 08 Dec 2026 10:30:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/katie-suarez-corredora-salvadorena-brooklyn.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Mayorga: programa de Cancillería ha facilitado hasta 20,000 visas de trabajo temporal en Estados Unidos</title>
-    <link>https://plumalibre.press/articulos/milena-mayorga-cancilleria-20000-visas-trabajo-temporal-estados-unidos.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/milena-mayorga-cancilleria-20000-visas-trabajo-temporal-estados-unidos.html</guid>
-    <description>La embajadora en Washington dijo que las visas H-2A y H-2B son para hotelería, construcción, agricultura y limpieza. En 2025, Estados Unidos rechazó el 58.22 % de las visas de turista pedidas por salvadoreños, según el Departamento de Estado.</description>
-    <category>Política</category>
-    <pubDate>Tue, 08 Dec 2026 08:24:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/milena-mayorga-visas-trabajo-temporal-washington.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

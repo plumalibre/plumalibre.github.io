@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 12 Dec 2026 20:00:36 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 04:58:55 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Gobierno pide a la CIDH no admitir el caso de Génesis, la bebé que estuvo presa en Izalco</title>
+    <link>https://plumalibre.press/articulos/gobierno-pide-cidh-no-admitir-caso-bebe-genesis-presa-izalco.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/gobierno-pide-cidh-no-admitir-caso-bebe-genesis-presa-izalco.html</guid>
+    <description>La niña pasó ocho meses con su madre en la Granja Penitenciaria de Izalco y murió en mayo de 2023. El Estado sostiene que no hay pruebas de que fuera entregada a su familia en riesgo de muerte.</description>
+    <category>Política</category>
+    <pubDate>Sun, 13 Dec 2026 22:58:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/abuela-bebe-genesis-tumba-regimen-excepcion-cidh.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Daniel Vigil y Harold Rivera, los dos conductores que perdieron la vida en el desvío de Atecozol</title>
     <link>https://plumalibre.press/articulos/daniel-vigil-harold-rivera-conductores-fallecidos-desvio-atecozol.html</link>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Tue, 08 Dec 2026 08:24:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/milena-mayorga-visas-trabajo-temporal-washington.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Familiares de 4 salvadoreños desaparecidos en Rusia aún sin respuesta de cancillería </title>
-    <link>https://plumalibre.press/articulos/familiares-de-4-salvadorenos-desaparecidos-en-rusi.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/familiares-de-4-salvadorenos-desaparecidos-en-rusi.html</guid>
-    <description>Persiste el silencio oficial: familiares de salvadoreños reclutados en Rusia denuncian falta de respuestas de Cancillería  ​A casi un año de haber reportado los primeros casos de engaño y reclutamient</description>
-    <category>Social</category>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000128448.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

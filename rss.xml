@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 13 Dec 2026 05:06:49 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 05:11:07 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Vino a ver a la Selecta y lleva 14 meses preso en Izalco: el caso del estadounidense José Gómez</title>
+    <link>https://plumalibre.press/articulos/jose-gomez-estadounidense-vino-ver-selecta-14-meses-preso-penal-izalco.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/jose-gomez-estadounidense-vino-ver-selecta-14-meses-preso-penal-izalco.html</guid>
+    <description>Nació en Nueva York, es hijo de salvadoreños y fue detenido en San Miguel dos días después de llegar. Su familia llevará el caso a la CIDH y al Congreso de Estados Unidos.</description>
+    <category>Política</category>
+    <pubDate>Sun, 13 Dec 2026 23:10:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/jose-noel-gomez-estadounidense-preso-penal-izalco.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Gobierno pide a la CIDH no admitir el caso de Génesis, la bebé que estuvo presa en Izalco</title>
     <link>https://plumalibre.press/articulos/gobierno-pide-cidh-no-admitir-caso-bebe-genesis-presa-izalco.html</link>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Tue, 08 Dec 2026 21:59:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/claudia-ortiz-agua-sucia-asamblea-ley-agua-potable.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>«Soy culpable»: acusado de apuñalar a joven salvadoreña mientras corría en Nueva York</title>
-    <link>https://plumalibre.press/articulos/soy-culpable-acusado-apunalar-joven-salvadorena-katie-suarez-corria-nueva-york.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/soy-culpable-acusado-apunalar-joven-salvadorena-katie-suarez-corria-nueva-york.html</guid>
-    <description>Sayed Mohassib, de 27 años, fue acusado de asesinato en segundo grado por la Fiscalía de Brooklyn. Katie Suárez, de 28, fue apuñalada en el cuello mientras corría el 30 de octubre.</description>
-    <category>Internacional</category>
-    <pubDate>Tue, 08 Dec 2026 10:30:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/katie-suarez-corredora-salvadorena-brooklyn.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

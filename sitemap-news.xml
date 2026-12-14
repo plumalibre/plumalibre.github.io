@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/comandos-salvamento-sonsonate-niega-intencion-agredir-altercado-bulevar-las-palmeras.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-14T17:55:00-06:00</news:publication_date>
+      <news:title>Comandos de Salvamento Sonsonate niega intención de agredir tras altercado en el bulevar Las Palmeras</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/jose-gomez-estadounidense-vino-ver-selecta-14-meses-preso-penal-izalco.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -46,62 +54,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-12</news:publication_date>
       <news:title>Administración Trump deporta a salvadoreños residentes en Maryland hacia África</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11T15:50:00-06:00</news:publication_date>
-      <news:title>Protestan frente a la Embajada de El Salvador en Washington contra el régimen de excepción</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/nueve-salvadorenos-deportados-africa-republica-centroafricana-bangui-ice-maryland.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11T15:49:00-06:00</news:publication_date>
-      <news:title>Nueve salvadoreños detenidos por ICE terminaron deportados en África: «Un tormento»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11T15:48:00-06:00</news:publication_date>
-      <news:title>Embajada de EE. UU.: el TPS sigue para los salvadoreños hasta nuevo aviso</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11T15:47:00-06:00</news:publication_date>
-      <news:title>Izalco juega la final el domingo a las 5 p. m.: así se compran los boletos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/salcoatitan-vientos-derriban-poste-motocicleta-frente-parque-cierre-calle.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11T15:46:00-06:00</news:publication_date>
-      <news:title>Viento tumba poste sobre una moto frente al parque de Salcoatitán</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/estados-unidos-pone-fin-a-los-programas-de-reunifi.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Estados Unidos pone fin a los programas de reunificación familiar para siete países de América Latina y el Caribe, incluyendo a El Salvador </news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/denuncian-hambre-torturas-y-aislamiento-en-la-nuev.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Denuncian hambre, torturas y aislamiento en la nueva megaprisión de Costa Rica inspirada en el modelo de Bukele</news:title>
     </news:news>
   </url>
 </urlset>

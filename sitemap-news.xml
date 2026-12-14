@@ -1,6 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/jose-gomez-estadounidense-vino-ver-selecta-14-meses-preso-penal-izalco.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-13T23:10:00-06:00</news:publication_date>
+      <news:title>Vino a ver a la Selecta y lleva 14 meses preso en Izalco: el caso del estadounidense José Gómez</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://plumalibre.press/articulos/gobierno-pide-cidh-no-admitir-caso-bebe-genesis-presa-izalco.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-13T22:58:00-06:00</news:publication_date>
+      <news:title>Gobierno pide a la CIDH no admitir el caso de Génesis, la bebé que estuvo presa en Izalco</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://plumalibre.press/articulos/a-mirar-al-cielo-lluvia-de-estrellas-geminidas-alc.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>¡A mirar al cielo! Lluvia de estrellas Gemínidas alcanza su punto máximo esta madrugada en El Salvador y la región</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/condenan-50-pandilleros-juayua-salcoatitan-penas-hasta-60-anos.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -78,54 +102,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-11</news:publication_date>
       <news:title>Denuncian hambre, torturas y aislamiento en la nueva megaprisión de Costa Rica inspirada en el modelo de Bukele</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/8955-ninos-estadounidenses-detencion-padres-salvadorenos-brookings.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T22:45:00-06:00</news:publication_date>
-      <news:title>8,955 niños estadounidenses sufrieron la detención de su padre o madre salvadoreño, según Brookings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T22:41:00-06:00</news:publication_date>
-      <news:title>Expertos de la ONU advierten que el juicio masivo a más de 500 del Barrio 18 pone en riesgo el proceso justo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T22:39:00-06:00</news:publication_date>
-      <news:title>EE. UU. termina el 11 de diciembre el permiso de reunificación familiar para salvadoreños, guatemaltecos y hondureños</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/tse-foto-dui-candidatos-papeletas-2027-manuel-gil-otra-manipulacion.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T22:31:00-06:00</news:publication_date>
-      <news:title>TSE pondrá la foto del DUI de los candidatos en las papeletas; Manuel Gil lo llama «otra manipulación»</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/capturan-izalco-hombre-58-anos-acusado-privar-libertad-adolescente-san-isidro.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T17:26:00-06:00</news:publication_date>
-      <news:title>Capturan a hombre de 58 años acusado de privar de libertad a una adolescente en Izalco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-10T17:21:00-06:00</news:publication_date>
-      <news:title>Sacan de agenda la jornada laboral de 11 horas</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 13 Dec 2026 05:11:07 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 03:32:43 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Vino a ver a la Selecta y lleva 14 meses preso en Izalco: el caso del estadounidense José Gómez</title>
@@ -24,6 +24,15 @@
     <category>Política</category>
     <pubDate>Sun, 13 Dec 2026 22:58:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/abuela-bebe-genesis-tumba-regimen-excepcion-cidh.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>¡A mirar al cielo! Lluvia de estrellas Gemínidas alcanza su punto máximo esta madrugada en El Salvador y la región</title>
+    <link>https://plumalibre.press/articulos/a-mirar-al-cielo-lluvia-de-estrellas-geminidas-alc.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/a-mirar-al-cielo-lluvia-de-estrellas-geminidas-alc.html</guid>
+    <description>El cielo salvadoreño y de toda la región centroamericana se convierte esta noche en escenario de las Gemínidas, considerada por organismos como la Administración Nacional de Aeronáutica y el Espacio (</description>
+    <category>Cultura</category>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000131655.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Condenan a 50 pandilleros de Juayúa y Salcoatitán a penas de hasta 60 años de cárcel</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Tue, 08 Dec 2026 22:54:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/fmln-planilla-diputados-sonsonate-2027-tse.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>«Hártensela»: diputada lleva agua sucia a la Asamblea tras rechazo a ley del agua</title>
-    <link>https://plumalibre.press/articulos/hartensela-claudia-ortiz-agua-sucia-asamblea-rechazo-ley-del-agua.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/hartensela-claudia-ortiz-agua-sucia-asamblea-rechazo-ley-del-agua.html</guid>
-    <description>La propuesta de Claudia Ortiz, de VAMOS, y una moción de Marcela Villatoro, de ARENA, sobre la falta de agua en comunidades no obtuvieron los votos para pasar a comisión.</description>
-    <category>Política</category>
-    <pubDate>Tue, 08 Dec 2026 21:59:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/claudia-ortiz-agua-sucia-asamblea-ley-agua-potable.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

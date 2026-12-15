@@ -40,28 +40,4 @@
       <news:title>¡A mirar al cielo! Lluvia de estrellas Gemínidas alcanza su punto máximo esta madrugada en El Salvador y la región</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/condenan-50-pandilleros-juayua-salcoatitan-penas-hasta-60-anos.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T23:06:00-06:00</news:publication_date>
-      <news:title>Condenan a 50 pandilleros de Juayúa y Salcoatitán a penas de hasta 60 años de cárcel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/daniel-vigil-harold-rivera-conductores-fallecidos-desvio-atecozol.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12T14:00:00-06:00</news:publication_date>
-      <news:title>Daniel Vigil y Harold Rivera, los dos conductores que perdieron la vida en el desvío de Atecozol</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/administracion-trump-deporta-a-salvadorenos-reside.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Administración Trump deporta a salvadoreños residentes en Maryland hacia África</news:title>
-    </news:news>
-  </url>
 </urlset>

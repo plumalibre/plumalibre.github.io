@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 15 Dec 2026 09:59:26 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 19:56:36 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Dos rastras chocan en el desvío Tres Ceibas, en la carretera a Sonsonate</title>
+    <link>https://plumalibre.press/articulos/dos-rastras-chocan-desvio-tres-ceibas-armenia-carretera-sonsonate.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/dos-rastras-chocan-desvio-tres-ceibas-armenia-carretera-sonsonate.html</guid>
+    <description>El Viceministerio de Transporte atiende el siniestro con grúas y regula el tránsito en el sector, en el distrito de Armenia.</description>
+    <category>Social</category>
+    <pubDate>Tue, 15 Dec 2026 13:56:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/rastras-chocan-desvio-tres-ceibas-armenia-vmt.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Para la Policía, solo el 25 % de los capturados del régimen tenía vínculo con pandillas, según cable de EE. UU.</title>
     <link>https://plumalibre.press/articulos/policia-25-por-ciento-capturados-regimen-vinculo-pandillas-cable-embajada-estados-unidos.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Wed, 09 Dec 2026 09:07:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/gerardo-hernandez-salvadoreno-detenido-ice-arkansas.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Padres de la salvadoreña Celeste Rivas retiran demanda civil contra el cantante D4vd para enfocarse en el proceso penal</title>
-    <link>https://plumalibre.press/articulos/padres-de-la-salvadorena-celeste-rivas-retiran-dem.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/padres-de-la-salvadorena-celeste-rivas-retiran-dem.html</guid>
-    <description>Los padres de Celeste Rivas Hernández, la adolescente de 14 años de origen salvadoreño asesinada en Estados Unidos, solicitaron formalmente el retiro de la demanda civil que mantenían contra el cantan</description>
-    <category>Internacional</category>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/celeste-rivas-2.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

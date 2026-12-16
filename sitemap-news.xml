@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/alcaldia-pipas-agua-205-familias-urbanizacion-el-sauce-sonzacate.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T15:52:00-06:00</news:publication_date>
+      <news:title>Alcaldía lleva agua en pipas a unas 205 familias de la urbanización El Sauce, en Sonzacate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/onu-297-muertos-ofensiva-carrefour-haiti-soldados-salvadorenos.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>

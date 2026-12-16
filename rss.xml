@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 16 Dec 2026 20:32:32 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 21:53:11 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Alcaldía lleva agua en pipas a unas 205 familias de la urbanización El Sauce, en Sonzacate</title>
+    <link>https://plumalibre.press/articulos/alcaldia-pipas-agua-205-familias-urbanizacion-el-sauce-sonzacate.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/alcaldia-pipas-agua-205-familias-urbanizacion-el-sauce-sonzacate.html</guid>
+    <description>Los habitantes se quedaron sin agua potable desde el lunes. La municipalidad de Sonsonate Centro los abastece con las pipas de Parques y Jardines.</description>
+    <category>Social</category>
+    <pubDate>Wed, 16 Dec 2026 15:52:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/pipas-agua-urbanizacion-el-sauce-sonzacate.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>La ONU cuenta 297 muertos en la ofensiva de Carrefour, donde combaten soldados salvadoreños</title>
     <link>https://plumalibre.press/articulos/onu-297-muertos-ofensiva-carrefour-haiti-soldados-salvadorenos.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/wilfredo-hernandez-condenado-21-anos-ahuachapan.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Desde el 18 de diciembre: vuelo directo de San Salvador a Madrid</title>
-    <link>https://plumalibre.press/articulos/air-europa-vuelo-directo-san-salvador-madrid-desde-18-diciembre.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/air-europa-vuelo-directo-san-salvador-madrid-desde-18-diciembre.html</guid>
-    <description>Air Europa operará tres vuelos por semana con un Boeing 787-8 Dreamliner. El trayecto dura algo más de diez horas.</description>
-    <category>Económico</category>
-    <pubDate>Wed, 09 Dec 2026 23:11:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/air-europa-vuelo-directo-san-salvador-madrid-18-diciembre.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

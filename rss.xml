@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 15 Dec 2026 19:56:36 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 02:35:25 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Dos rastras chocan en el desvío Tres Ceibas, en la carretera a Sonsonate</title>
@@ -15,6 +15,15 @@
     <category>Social</category>
     <pubDate>Tue, 15 Dec 2026 13:56:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/rastras-chocan-desvio-tres-ceibas-armenia-vmt.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Tragedia en misión internacional: Mueren tres soldados salvadoreños en enfrentamiento con pandillas en Haití</title>
+    <link>https://plumalibre.press/articulos/tragedia-en-mision-internacional-mueren-tres-solda.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/tragedia-en-mision-internacional-mueren-tres-solda.html</guid>
+    <description>Tres militares salvadoreños murieron durante un operativo contra pandilleros en Haití, país donde el presidente Nayib Bukele mantiene desplegados a más de 2.000 soldados, informó este martes (15.12.20</description>
+    <category>Internacional</category>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/ap26317687556975.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Para la Policía, solo el 25 % de los capturados del régimen tenía vínculo con pandillas, según cable de EE. UU.</title>
@@ -267,15 +276,6 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 10:07:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/transporte-publico-987-unidades-dejaran-circular-enero-2027.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Salvadoreño detenido por ICE en su cita de migración: partidarios de Trump piden su liberación</title>
-    <link>https://plumalibre.press/articulos/republicanos-arkansas-piden-liberar-salvadoreno-gerardo-hernandez-detenido-ice.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/republicanos-arkansas-piden-liberar-salvadoreno-gerardo-hernandez-detenido-ice.html</guid>
-    <description>Gerardo Hernández, de 31 años, llegó a Estados Unidos a los 7. Fue detenido el 30 de noviembre en una cita de inmigración, cuando tramitaba su residencia. ICE lo llama «extranjero ilegal criminal».</description>
-    <category>Internacional</category>
-    <pubDate>Wed, 09 Dec 2026 09:07:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/gerardo-hernandez-salvadoreno-detenido-ice-arkansas.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

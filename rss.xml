@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 16 Dec 2026 02:35:25 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 05:09:50 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Dos rastras chocan en el desvío Tres Ceibas, en la carretera a Sonsonate</title>
@@ -24,6 +24,15 @@
     <category>Internacional</category>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/ap26317687556975.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Investigación de AFP revela que el gobierno de Nayib Bukele enterró a presos en fosas comunes sin notificar a sus familiares  </title>
+    <link>https://plumalibre.press/articulos/investigacion-de-afp-revela-que-el-gobierno-de-nay.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/investigacion-de-afp-revela-que-el-gobierno-de-nay.html</guid>
+    <description>​Una investigación publicada este martes 15 de diciembre por la Agence France-Presse (AFP) documenta que el gobierno de El Salvador, encabezado por el presidente Nayib Bukele, sepultó en fosas comunes</description>
+    <category>Internacional</category>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000132738.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Para la Policía, solo el 25 % de los capturados del régimen tenía vínculo con pandillas, según cable de EE. UU.</title>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Wed, 09 Dec 2026 12:47:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/walter-bolanos-accidente-estadio-ana-mercedes-campos-sonsonate.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Casi mil buses dejarían de circular en enero, advierten transportistas</title>
-    <link>https://plumalibre.press/articulos/transportistas-advierten-casi-mil-buses-dejaran-circular-enero-2027.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/transportistas-advierten-casi-mil-buses-dejaran-circular-enero-2027.html</guid>
-    <description>La Mesa Nacional de Transporte dice que 987 unidades cumplen su vida útil y que los dueños no tienen dinero para cambiarlas. Calculan que 400,000 usuarios se quedarían sin bus. Piden que el presidente intervenga.</description>
-    <category>Económico</category>
-    <pubDate>Wed, 09 Dec 2026 10:07:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/transporte-publico-987-unidades-dejaran-circular-enero-2027.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

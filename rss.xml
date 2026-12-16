@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 16 Dec 2026 05:09:50 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 20:32:32 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La ONU cuenta 297 muertos en la ofensiva de Carrefour, donde combaten soldados salvadoreños</title>
+    <link>https://plumalibre.press/articulos/onu-297-muertos-ofensiva-carrefour-haiti-soldados-salvadorenos.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/onu-297-muertos-ofensiva-carrefour-haiti-soldados-salvadorenos.html</guid>
+    <description>Entre el 2 y el 10 de diciembre hubo además 150 heridos y más de 16,000 desplazados. El alto comisionado Volker Türk dice que la cifra «plantea interrogantes» y pide una investigación independiente.</description>
+    <category>Internacional</category>
+    <pubDate>Wed, 16 Dec 2026 14:32:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/onu-297-muertos-carrefour-haiti-ataque-helicoptero.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Dos rastras chocan en el desvío Tres Ceibas, en la carretera a Sonsonate</title>
     <link>https://plumalibre.press/articulos/dos-rastras-chocan-desvio-tres-ceibas-armenia-carretera-sonsonate.html</link>
@@ -267,15 +276,6 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 23:11:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/air-europa-vuelo-directo-san-salvador-madrid-18-diciembre.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>A Walter Bolaños le faltaban cuatro días para cumplir 25 años</title>
-    <link>https://plumalibre.press/articulos/walter-bolanos-faltaban-cuatro-dias-cumplir-25-anos-accidente-estadio-sonsonate.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/walter-bolanos-faltaban-cuatro-dias-cumplir-25-anos-accidente-estadio-sonsonate.html</guid>
-    <description>El joven falleció en la madrugada de este miércoles, cuando su motocicleta chocó contra un camión cisterna estacionado frente al estadio Ana Mercedes Campos, en Sonsonate. Su madre lo despidió con un mensaje público.</description>
-    <category>Social</category>
-    <pubDate>Wed, 09 Dec 2026 12:47:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/walter-bolanos-accidente-estadio-ana-mercedes-campos-sonsonate.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

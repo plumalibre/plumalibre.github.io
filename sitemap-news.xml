@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/onu-297-muertos-ofensiva-carrefour-haiti-soldados-salvadorenos.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-16T14:32:00-06:00</news:publication_date>
+      <news:title>La ONU cuenta 297 muertos en la ofensiva de Carrefour, donde combaten soldados salvadoreños</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/dos-rastras-chocan-desvio-tres-ceibas-armenia-carretera-sonsonate.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -38,30 +46,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-14T17:55:00-06:00</news:publication_date>
       <news:title>Comandos de Salvamento Sonsonate niega intención de agredir tras altercado en el bulevar Las Palmeras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/jose-gomez-estadounidense-vino-ver-selecta-14-meses-preso-penal-izalco.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T23:10:00-06:00</news:publication_date>
-      <news:title>Vino a ver a la Selecta y lleva 14 meses preso en Izalco: el caso del estadounidense José Gómez</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/gobierno-pide-cidh-no-admitir-caso-bebe-genesis-presa-izalco.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13T22:58:00-06:00</news:publication_date>
-      <news:title>Gobierno pide a la CIDH no admitir el caso de Génesis, la bebé que estuvo presa en Izalco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/a-mirar-al-cielo-lluvia-de-estrellas-geminidas-alc.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>¡A mirar al cielo! Lluvia de estrellas Gemínidas alcanza su punto máximo esta madrugada en El Salvador y la región</news:title>
     </news:news>
   </url>
 </urlset>

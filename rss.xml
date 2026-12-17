@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:00:23 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 14:36:00 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Persisten los cortes de agua potable en colonias de Sonzacate</title>
@@ -15,6 +15,15 @@
     <category>Social</category>
     <pubDate>Thu, 17 Dec 2026 07:00:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/persisten-cortes-agua-potable-colonias-sonzacate-el-sauce.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Bukele anuncia $1 millón para familias de soldados muertos en Haití</title>
+    <link>https://plumalibre.press/articulos/bukele-anuncia-1-millon-para-familias-de-soldados.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/bukele-anuncia-1-millon-para-familias-de-soldados.html</guid>
+    <description>El presidente de El Salvador, Nayib Bukele, anunció este jueves la creación de un fondo adicional de $1 millón destinado a apoyar económicamente a las familias de los tres miembros de la Fuerza Armada</description>
+    <category>Política</category>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000133704.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Cabo de la PNC mata a su pareja, una agente de 24 años, y luego se quita la vida en La Libertad</title>
@@ -267,15 +276,6 @@
     <category>Económico</category>
     <pubDate>Thu, 10 Dec 2026 17:21:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/consejo-superior-trabajo-jornada-11-horas-rolando-castro.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Vientos nortes con ráfagas de hasta 60 km/h desde este jueves</title>
-    <link>https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/vientos-nortes-rafagas-60-kmh-jueves-10-sabado-12-diciembre-marn.html</guid>
-    <description>El Ministerio de Medio Ambiente prevé vientos del norte desde el jueves 10 hasta la madrugada del sábado 12, con madrugadas frescas y tardes cálidas.</description>
-    <category>Social</category>
-    <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/vientos-nortes-rafagas-60-kmh-diciembre-el-salvador.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

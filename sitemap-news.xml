@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/persisten-cortes-agua-potable-colonias-sonzacate.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-17T07:00:00-06:00</news:publication_date>
+      <news:title>Persisten los cortes de agua potable en colonias de Sonzacate</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/cabo-pnc-mata-pareja-agente-24-anos-se-quita-la-vida-la-libertad.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -54,22 +62,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>Investigación de AFP revela que el gobierno de Nayib Bukele enterró a presos en fosas comunes sin notificar a sus familiares  </news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/policia-25-por-ciento-capturados-regimen-vinculo-pandillas-cable-embajada-estados-unidos.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T19:30:00-06:00</news:publication_date>
-      <news:title>Para la Policía, solo el 25 % de los capturados del régimen tenía vínculo con pandillas, según cable de EE. UU.</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/comandos-salvamento-sonsonate-niega-intencion-agredir-altercado-bulevar-las-palmeras.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-14T17:55:00-06:00</news:publication_date>
-      <news:title>Comandos de Salvamento Sonsonate niega intención de agredir tras altercado en el bulevar Las Palmeras</news:title>
     </news:news>
   </url>
 </urlset>

@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 17 Dec 2026 04:27:39 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 13:00:23 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Persisten los cortes de agua potable en colonias de Sonzacate</title>
+    <link>https://plumalibre.press/articulos/persisten-cortes-agua-potable-colonias-sonzacate.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/persisten-cortes-agua-potable-colonias-sonzacate.html</guid>
+    <description>La urbanización El Sauce cumple varios días sin servicio y se abastece con pipas de la alcaldía. Vecinos de Santa Eugenia y Los Castaños también reportan falta de agua.</description>
+    <category>Social</category>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/persisten-cortes-agua-potable-colonias-sonzacate-el-sauce.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Cabo de la PNC mata a su pareja, una agente de 24 años, y luego se quita la vida en La Libertad</title>
     <link>https://plumalibre.press/articulos/cabo-pnc-mata-pareja-agente-24-anos-se-quita-la-vida-la-libertad.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/vientos-nortes-rafagas-60-kmh-diciembre-el-salvador.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Gasolina baja $0.16 tras cinco quincenas sin cambios</title>
-    <link>https://plumalibre.press/articulos/gasolina-baja-016-cinco-quincenas-sin-cambios-precios-8-al-21-diciembre.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/gasolina-baja-016-cinco-quincenas-sin-cambios-precios-8-al-21-diciembre.html</guid>
-    <description>La gasolina superior queda en $4.97 y la regular en $4.64 en la zona central hasta el 21 de diciembre, según la Dirección General de Energía, Hidrocarburos y Minas.</description>
-    <category>Económico</category>
-    <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/gasolina-baja-016-precios-8-al-21-diciembre-el-salvador.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

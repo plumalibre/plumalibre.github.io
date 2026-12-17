@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 16 Dec 2026 21:53:11 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 01:28:51 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Alcaldía lleva agua en pipas a unas 205 familias de la urbanización El Sauce, en Sonzacate</title>
@@ -24,6 +24,15 @@
     <category>Internacional</category>
     <pubDate>Wed, 16 Dec 2026 14:32:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/onu-297-muertos-carrefour-haiti-ataque-helicoptero.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>2026 se convierte en el año más mortal en las carreteras de El Salvador: van 1,420 fallecidos</title>
+    <link>https://plumalibre.press/articulos/2026-se-convierte-en-el-ano-mas-mortal-en-las-carr.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/2026-se-convierte-en-el-ano-mas-mortal-en-las-carr.html</guid>
+    <description>​Con un promedio de cuatro muertos al día, la cifra ya superó el récord histórico de 2019 y representa un aumento del 23.5% respecto al mismo periodo de 2025. Los motociclistas encabezan la lista de v</description>
+    <category>Social</category>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/1000133564.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Dos rastras chocan en el desvío Tres Ceibas, en la carretera a Sonsonate</title>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/asamblea-aprueba-515-millones-deuda-presupuesto-2027.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>21 años de cárcel por violar a una niña de 10 años en Ahuachapán</title>
-    <link>https://plumalibre.press/articulos/21-anos-carcel-wilfredo-hernandez-violar-nina-10-anos-ahuachapan.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/21-anos-carcel-wilfredo-hernandez-violar-nina-10-anos-ahuachapan.html</guid>
-    <description>El Tribunal de Sentencia de Ahuachapán condenó a Wilfredo Hernández por violación en menor o incapaz agravada, informó la Fiscalía.</description>
-    <category>Social</category>
-    <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/wilfredo-hernandez-condenado-21-anos-ahuachapan.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

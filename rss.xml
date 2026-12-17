@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 17 Dec 2026 01:28:51 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 04:27:39 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Cabo de la PNC mata a su pareja, una agente de 24 años, y luego se quita la vida en La Libertad</title>
+    <link>https://plumalibre.press/articulos/cabo-pnc-mata-pareja-agente-24-anos-se-quita-la-vida-la-libertad.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/cabo-pnc-mata-pareja-agente-24-anos-se-quita-la-vida-la-libertad.html</guid>
+    <description>La Policía confirmó que ambos eran miembros de la institución. El gremio policial habla de un «deterioro» emocional en los agentes.</description>
+    <category>Social</category>
+    <pubDate>Wed, 16 Dec 2026 22:27:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/cabo-pnc-mata-pareja-agente-la-libertad-archivo-pnc.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Alcaldía lleva agua en pipas a unas 205 familias de la urbanización El Sauce, en Sonzacate</title>
     <link>https://plumalibre.press/articulos/alcaldia-pipas-agua-205-familias-urbanizacion-el-sauce-sonzacate.html</link>
@@ -267,15 +276,6 @@
     <category>Económico</category>
     <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/gasolina-baja-016-precios-8-al-21-diciembre-el-salvador.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Asamblea aprueba $515 millones en deuda para el presupuesto 2027</title>
-    <link>https://plumalibre.press/articulos/asamblea-aprueba-515-millones-deuda-titulos-valores-presupuesto-2027.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/asamblea-aprueba-515-millones-deuda-titulos-valores-presupuesto-2027.html</guid>
-    <description>Con 57 votos, los diputados autorizaron al Gobierno a emitir títulos valores para cubrir la brecha de financiamiento del presupuesto del próximo año.</description>
-    <category>Política</category>
-    <pubDate>Wed, 09 Dec 2026 23:12:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/asamblea-aprueba-515-millones-deuda-presupuesto-2027.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

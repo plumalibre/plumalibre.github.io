@@ -56,28 +56,4 @@
       <news:title>2026 se convierte en el año más mortal en las carreteras de El Salvador: van 1,420 fallecidos</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/dos-rastras-chocan-desvio-tres-ceibas-armenia-carretera-sonsonate.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15T13:56:00-06:00</news:publication_date>
-      <news:title>Dos rastras chocan en el desvío Tres Ceibas, en la carretera a Sonsonate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/tragedia-en-mision-internacional-mueren-tres-solda.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Tragedia en misión internacional: Mueren tres soldados salvadoreños en enfrentamiento con pandillas en Haití</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/investigacion-de-afp-revela-que-el-gobierno-de-nay.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Investigación de AFP revela que el gobierno de Nayib Bukele enterró a presos en fosas comunes sin notificar a sus familiares  </news:title>
-    </news:news>
-  </url>
 </urlset>

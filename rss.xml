@@ -5,7 +5,7 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Thu, 17 Dec 2026 14:36:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 02:38:41 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
     <title>Persisten los cortes de agua potable en colonias de Sonzacate</title>
@@ -15,6 +15,15 @@
     <category>Social</category>
     <pubDate>Thu, 17 Dec 2026 07:00:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/persisten-cortes-agua-potable-colonias-sonzacate-el-sauce.jpg" length="0" type="image/jpeg"/>
+  </item>
+  <item>
+    <title>Diputados oficilaistas aprueban refuerzo de $11.9  millones para militares</title>
+    <link>https://plumalibre.press/articulos/diputados-oficilaistas-aprueban-refuerzo-de-11-9-m.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/diputados-oficilaistas-aprueban-refuerzo-de-11-9-m.html</guid>
+    <description>Los fondos, provenientes de excedentes del IVA, serán destinados a la adquisición de armamento estratégico. La oposición cuestionó la falta de transparencia y vinculó el gasto con la misión salvadoreñ</description>
+    <category>Política</category>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <enclosure url="https://plumalibre.press/assets/8242288.jpg" length="0" type="image/jpeg"/>
   </item>
   <item>
     <title>Bukele anuncia $1 millón para familias de soldados muertos en Haití</title>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Thu, 10 Dec 2026 17:26:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/captura-izalco-san-isidro-rigoberto-mira-sanchez.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Sacan de agenda la jornada laboral de 11 horas</title>
-    <link>https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/consejo-superior-trabajo-saca-agenda-jornada-laboral-11-horas.html</guid>
-    <description>El Consejo Superior del Trabajo acordó por unanimidad que la propuesta de trabajar cuatro días de 11 horas deja de estar en sus discusiones. La jornada sigue siendo de ocho horas diarias y 44 semanales.</description>
-    <category>Económico</category>
-    <pubDate>Thu, 10 Dec 2026 17:21:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/consejo-superior-trabajo-jornada-11-horas-rolando-castro.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

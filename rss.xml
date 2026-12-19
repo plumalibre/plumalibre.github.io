@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 19 Dec 2026 16:30:23 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 19:30:21 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Alcalde de Sonsonate acepta los juegos que donó el candidato de Nuevas Ideas para el parque Rafael Campo</title>
+    <link>https://plumalibre.press/articulos/alcalde-sonsonate-acepta-juegos-dono-candidato-nuevas-ideas-parque-rafael-campo.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/alcalde-sonsonate-acepta-juegos-dono-candidato-nuevas-ideas-parque-rafael-campo.html</guid>
+    <description>«No tenemos pleito con nadie, menos con los niños», dijo Roberto Aquino. El 22 de diciembre llegan otros juegos comprados por la alcaldía.</description>
+    <category>Política</category>
+    <pubDate>Sat, 19 Dec 2026 13:30:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/roberto-aquino-alcalde-sonsonate-juegos-parque-rafael-campo.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Denuncian la captura de Jesús Arévalo, creador de contenido que cuestionaba a diputados</title>
     <link>https://plumalibre.press/articulos/denuncian-captura-jesus-arevalo-creador-contenido-cuestionaba-diputados.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Thu, 10 Dec 2026 22:45:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/ninos-estadounidenses-padres-salvadorenos-detenidos-brookings-dhs.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Expertos de la ONU advierten que el juicio masivo a más de 500 del Barrio 18 pone en riesgo el proceso justo</title>
-    <link>https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/expertos-onu-juicio-masivo-barrio-18-riesgo-proceso-justo-el-salvador.html</guid>
-    <description>Cuatro relatores especiales y el Grupo de Trabajo sobre Desapariciones Forzadas pidieron evaluar las pruebas de cada acusado: «Nadie debería ser condenado únicamente por sus tatuajes», dijeron.</description>
-    <category>Política</category>
-    <pubDate>Thu, 10 Dec 2026 22:41:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/onu-juicio-masivo-barrio-18-el-salvador-efe.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

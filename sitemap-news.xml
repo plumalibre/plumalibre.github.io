@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/senador-peter-welch-pide-liberar-ruth-lopez-abogada-19-meses-detenida.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-19T08:52:00-06:00</news:publication_date>
+      <news:title>Senador de EE. UU. pide liberar «de inmediato» a la abogada Ruth López</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/constitucional-espanol-anula-la-extradicion-de-un.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -30,38 +38,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Bukele anuncia $1 millón para familias de soldados muertos en Haití</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/cabo-pnc-mata-pareja-agente-24-anos-se-quita-la-vida-la-libertad.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T22:27:00-06:00</news:publication_date>
-      <news:title>Cabo de la PNC mata a su pareja, una agente de 24 años, y luego se quita la vida en La Libertad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/alcaldia-pipas-agua-205-familias-urbanizacion-el-sauce-sonzacate.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T15:52:00-06:00</news:publication_date>
-      <news:title>Alcaldía lleva agua en pipas a unas 205 familias de la urbanización El Sauce, en Sonzacate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/onu-297-muertos-ofensiva-carrefour-haiti-soldados-salvadorenos.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16T14:32:00-06:00</news:publication_date>
-      <news:title>La ONU cuenta 297 muertos en la ofensiva de Carrefour, donde combaten soldados salvadoreños</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/2026-se-convierte-en-el-ano-mas-mortal-en-las-carr.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>2026 se convierte en el año más mortal en las carreteras de El Salvador: van 1,420 fallecidos</news:title>
     </news:news>
   </url>
 </urlset>

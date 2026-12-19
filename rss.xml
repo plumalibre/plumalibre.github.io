@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sat, 19 Dec 2026 14:53:12 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 16:30:23 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Denuncian la captura de Jesús Arévalo, creador de contenido que cuestionaba a diputados</title>
+    <link>https://plumalibre.press/articulos/denuncian-captura-jesus-arevalo-creador-contenido-cuestionaba-diputados.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/denuncian-captura-jesus-arevalo-creador-contenido-cuestionaba-diputados.html</guid>
+    <description>El Movimiento de Víctimas del Régimen pide que se le informe el motivo de su detención. En mayo, Arévalo había denunciado acoso de la PNC.</description>
+    <category>Política</category>
+    <pubDate>Sat, 19 Dec 2026 10:30:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/jesus-arevalo-creador-contenido-captura-san-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Senador de EE. UU. pide liberar «de inmediato» a la abogada Ruth López</title>
     <link>https://plumalibre.press/articulos/senador-peter-welch-pide-liberar-ruth-lopez-abogada-19-meses-detenida.html</link>
@@ -267,15 +276,6 @@
     <category>Política</category>
     <pubDate>Thu, 10 Dec 2026 22:41:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/onu-juicio-masivo-barrio-18-el-salvador-efe.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>EE. UU. termina el 11 de diciembre el permiso de reunificación familiar para salvadoreños, guatemaltecos y hondureños</title>
-    <link>https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/eeuu-termina-permiso-reunificacion-familiar-frp-salvadorenos-11-diciembre.html</guid>
-    <description>Quienes entraron con el FRP y no tengan una solicitud de residencia pendiente recibirán un aviso de USCIS: tendrán 60 días para salir si no cuentan con otra base legal para quedarse.</description>
-    <category>Internacional</category>
-    <pubDate>Thu, 10 Dec 2026 22:39:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/fin-permiso-reunificacion-familiar-frp-joseph-edlow-uscis.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

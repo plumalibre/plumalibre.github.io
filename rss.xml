@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 20 Dec 2026 18:17:23 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 21:17:24 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>«Exigimos su inmediata libertad»: periodistas dicen no saber dónde está Jesús Arévalo</title>
+    <link>https://plumalibre.press/articulos/periodistas-exigen-libertad-jesus-arevalo-desconocen-paradero.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/periodistas-exigen-libertad-jesus-arevalo-desconocen-paradero.html</guid>
+    <description>Compañeros del creador de contenido aseguran que los policías se lo llevaron de su vivienda sin mostrar una orden de captura.</description>
+    <category>Política</category>
+    <pubDate>Sun, 20 Dec 2026 15:20:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/periodistas-exigen-libertad-jesus-arevalo-conferencia.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Muere niño de seis años herido en la explosión de la cohetería de Izalco</title>
     <link>https://plumalibre.press/articulos/muere-nino-seis-anos-explosion-coheteria-izalco-el-sunza-tercera-victima.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Fri, 11 Dec 2026 15:48:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/timothy-brown-vocero-embajada-eeuu-tps-salvadorenos.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Izalco juega la final el domingo a las 5 p. m.: así se compran los boletos</title>
-    <link>https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/izalco-final-copa-fox-domingo-13-diciembre-boletos-todoticket-taquilla-magico-gonzalez.html</guid>
-    <description>AD Izalco y Independiente de San Vicente definen el campeón de la Copa FOX en el Mágico González. Hay boletos en los kioscos de TodoTicket y la taquilla del estadio abre a las 12 del mediodía.</description>
-    <category>Deportes</category>
-    <pubDate>Fri, 11 Dec 2026 15:47:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/izalco-final-copa-fox-boletos-jugadores-indes.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

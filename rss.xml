@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 20 Dec 2026 15:15:51 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 18:17:23 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Muere niño de seis años herido en la explosión de la cohetería de Izalco</title>
+    <link>https://plumalibre.press/articulos/muere-nino-seis-anos-explosion-coheteria-izalco-el-sunza-tercera-victima.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/muere-nino-seis-anos-explosion-coheteria-izalco-el-sunza-tercera-victima.html</guid>
+    <description>Rafael pasó 19 días en el Hospital Bloom. Es la tercera víctima mortal de la explosión del 30 de noviembre en el cantón El Sunza.</description>
+    <category>Social</category>
+    <pubDate>Sun, 20 Dec 2026 12:20:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/coheteria-el-sunza-izalco-muere-nino-seis-anos.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>«Mis manos no las vendo»: muere don Pedrito, el sobador de la San Genaro</title>
     <link>https://plumalibre.press/articulos/muere-don-pedrito-sobador-colonia-san-genaro-sonsonate.html</link>
@@ -267,15 +276,6 @@
     <category>Deportes</category>
     <pubDate>Fri, 11 Dec 2026 15:47:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/izalco-final-copa-fox-boletos-jugadores-indes.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Viento tumba poste sobre una moto frente al parque de Salcoatitán</title>
-    <link>https://plumalibre.press/articulos/salcoatitan-vientos-derriban-poste-motocicleta-frente-parque-cierre-calle.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/salcoatitan-vientos-derriban-poste-motocicleta-frente-parque-cierre-calle.html</guid>
-    <description>Los fuertes vientos de la madrugada dañaron dos postes de líneas eléctricas primarias. La alcaldía cerró el paso de vehículos y peatones en la zona mientras AES CLESA hace las reparaciones.</description>
-    <category>Social</category>
-    <pubDate>Fri, 11 Dec 2026 15:46:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/salcoatitan-poste-caido-motocicleta-vientos-parque.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

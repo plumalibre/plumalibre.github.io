@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Sun, 20 Dec 2026 03:00:23 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 04:55:03 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Inter Santa Tecla, campeón por primera vez: venció 3-1 en penales a FAS</title>
+    <link>https://plumalibre.press/articulos/inter-santa-tecla-campeon-apertura-2026-penales-fas.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/inter-santa-tecla-campeon-apertura-2026-penales-fas.html</guid>
+    <description>Empataron 0-0 en 120 minutos. FAS jugó con diez desde el minuto 10 y el portero Sergio Sibrián atajó dos penales.</description>
+    <category>Deportes</category>
+    <pubDate>Sat, 19 Dec 2026 22:54:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/inter-santa-tecla-campeon-apertura-2026.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Le pidió que «lo recordara como un héroe»: sepultan en Chalchuapa a militar muerto en Haití</title>
     <link>https://plumalibre.press/articulos/sepultan-chalchuapa-militar-fernando-cruz-linares-muerto-haiti.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000130458.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Denuncian hambre, torturas y aislamiento en la nueva megaprisión de Costa Rica inspirada en el modelo de Bukele</title>
-    <link>https://plumalibre.press/articulos/denuncian-hambre-torturas-y-aislamiento-en-la-nuev.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/denuncian-hambre-torturas-y-aislamiento-en-la-nuev.html</guid>
-    <description>​Una inspección preliminar de la Fiscalía halló posibles indicios de violaciones a los derechos humanos dentro del recinto penitenciario, mientras las autoridades defienden el régimen de estricta cont</description>
-    <category>Internacional</category>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000130678.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

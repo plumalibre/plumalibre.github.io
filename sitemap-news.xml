@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://plumalibre.press/articulos/cepa-podria-comprar-sin-esperar-junta-directiva-reforma-asamblea.html</loc>
+    <news:news>
+      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
+      <news:publication_date>2026-12-22T08:50:00-06:00</news:publication_date>
+      <news:title>CEPA podría comprar sin esperar a su junta directiva</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://plumalibre.press/articulos/chucho-loco-75-anos-condenan-58-pandilleros-sonsonate-san-cocos-locos.html</loc>
     <news:news>
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
@@ -30,46 +38,6 @@
       <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
       <news:publication_date>2026-12-20T09:17:00-06:00</news:publication_date>
       <news:title>«Mis manos no las vendo»: muere don Pedrito, el sobador de la San Genaro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/inter-santa-tecla-campeon-apertura-2026-penales-fas.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T22:54:00-06:00</news:publication_date>
-      <news:title>Inter Santa Tecla, campeón por primera vez: venció 3-1 en penales a FAS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/sepultan-chalchuapa-militar-fernando-cruz-linares-muerto-haiti.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T21:00:00-06:00</news:publication_date>
-      <news:title>Le pidió que «lo recordara como un héroe»: sepultan en Chalchuapa a militar muerto en Haití</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/alcalde-sonsonate-acepta-juegos-dono-candidato-nuevas-ideas-parque-rafael-campo.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T13:30:00-06:00</news:publication_date>
-      <news:title>Alcalde de Sonsonate acepta los juegos que donó el candidato de Nuevas Ideas para el parque Rafael Campo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/denuncian-captura-jesus-arevalo-creador-contenido-cuestionaba-diputados.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T10:30:00-06:00</news:publication_date>
-      <news:title>Denuncian la captura de Jesús Arévalo, creador de contenido que cuestionaba a diputados</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/senador-peter-welch-pide-liberar-ruth-lopez-abogada-19-meses-detenida.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-19T08:52:00-06:00</news:publication_date>
-      <news:title>Senador de EE. UU. pide liberar «de inmediato» a la abogada Ruth López</news:title>
     </news:news>
   </url>
 </urlset>

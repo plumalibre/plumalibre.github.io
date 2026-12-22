@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Mon, 21 Dec 2026 21:00:32 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 01:49:38 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>«Chucho Loco» recibe 75 años; condenan a 58 pandilleros en Sonsonate</title>
+    <link>https://plumalibre.press/articulos/chucho-loco-75-anos-condenan-58-pandilleros-sonsonate-san-cocos-locos.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/chucho-loco-75-anos-condenan-58-pandilleros-sonsonate-san-cocos-locos.html</guid>
+    <description>Eran de la clica San Cocos Locos Salvatruchos, de la MS, que operaba en distintos puntos de Sonsonate. Cincuenta recibieron 45 años de prisión.</description>
+    <category>Social</category>
+    <pubDate>Mon, 21 Dec 2026 19:50:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/condenados-clica-san-cocos-locos-sonsonate-centros-judiciales.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>«Exigimos su inmediata libertad»: periodistas dicen no saber dónde está Jesús Arévalo</title>
     <link>https://plumalibre.press/articulos/periodistas-exigen-libertad-jesus-arevalo-desconocen-paradero.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Fri, 11 Dec 2026 15:49:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/salvadorenos-deportados-africa-bangui-republica-centroafricana.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Embajada de EE. UU.: el TPS sigue para los salvadoreños hasta nuevo aviso</title>
-    <link>https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/embajada-eeuu-tps-salvadorenos-sigue-hasta-nuevo-aviso-timothy-brown.html</guid>
-    <description>«Si esto cambia, vamos a anunciarlo», dijo el vocero Timothy Brown. El programa venció el 9 de septiembre y todavía no hay una prórroga oficial.</description>
-    <category>Internacional</category>
-    <pubDate>Fri, 11 Dec 2026 15:48:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/timothy-brown-vocero-embajada-eeuu-tps-salvadorenos.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

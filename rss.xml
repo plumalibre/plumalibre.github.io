@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 23 Dec 2026 18:57:03 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 20:39:48 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Asamblea aprueba otros $75 millones en deuda por la sequía</title>
+    <link>https://plumalibre.press/articulos/asamblea-aprueba-otros-75-millones-en-deuda-por-la-sequia.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/asamblea-aprueba-otros-75-millones-en-deuda-por-la-sequia.html</guid>
+    <description>Con 57 votos, la Asamblea autorizó un préstamo contingente con la CAF para atender los efectos de la sequía por El Niño.</description>
+    <category>Política</category>
+    <pubDate>Wed, 23 Dec 2026 14:39:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/asamblea-aprueba-prestamo-caf-75-millones-sequia.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>La canasta bajó en noviembre, pero sigue $19 más cara que en enero</title>
     <link>https://plumalibre.press/articulos/canasta-basica-baja-noviembre-sigue-19-dolares-mas-cara-que-enero.html</link>
@@ -267,15 +276,6 @@
     <category>Social</category>
     <pubDate>Sat, 12 Dec 2026 14:00:00 -0600</pubDate>
     <enclosure url="https://plumalibre.press/assets/daniel-vigil-harold-rivera-choque-atecozol.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Administración Trump deporta a salvadoreños residentes en Maryland hacia África</title>
-    <link>https://plumalibre.press/articulos/administracion-trump-deporta-a-salvadorenos-reside.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/administracion-trump-deporta-a-salvadorenos-reside.html</guid>
-    <description>Un grupo de inmigrantes salvadoreños que residían en el estado de Maryland denunció haber sido deportado por las autoridades migratorias de Estados Unidos hacia la República Centroafricana sin notific</description>
-    <category>Internacional</category>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-    <enclosure url="https://plumalibre.press/assets/1000130870.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

@@ -24,28 +24,4 @@
       <news:title>«Chucho Loco» recibe 75 años; condenan a 58 pandilleros en Sonsonate</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/periodistas-exigen-libertad-jesus-arevalo-desconocen-paradero.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T15:20:00-06:00</news:publication_date>
-      <news:title>«Exigimos su inmediata libertad»: periodistas dicen no saber dónde está Jesús Arévalo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/muere-nino-seis-anos-explosion-coheteria-izalco-el-sunza-tercera-victima.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T12:20:00-06:00</news:publication_date>
-      <news:title>Muere niño de seis años herido en la explosión de la cohetería de Izalco</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/muere-don-pedrito-sobador-colonia-san-genaro-sonsonate.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-20T09:17:00-06:00</news:publication_date>
-      <news:title>«Mis manos no las vendo»: muere don Pedrito, el sobador de la San Genaro</news:title>
-    </news:news>
-  </url>
 </urlset>

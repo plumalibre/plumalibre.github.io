@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Tue, 22 Dec 2026 14:51:16 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 00:32:35 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>La canasta bajó en noviembre, pero sigue $19 más cara que en enero</title>
+    <link>https://plumalibre.press/articulos/canasta-basica-baja-noviembre-sigue-19-dolares-mas-cara-que-enero.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/canasta-basica-baja-noviembre-sigue-19-dolares-mas-cara-que-enero.html</guid>
+    <description>La canasta básica urbana costó $270.07 en noviembre, $4.40 menos que en octubre y $19.25 más que en enero.</description>
+    <category>Económico</category>
+    <pubDate>Tue, 22 Dec 2026 18:32:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/canasta-basica-noviembre-agromercado-el-salvador.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>CEPA podría comprar sin esperar a su junta directiva</title>
     <link>https://plumalibre.press/articulos/cepa-podria-comprar-sin-esperar-junta-directiva-reforma-asamblea.html</link>
@@ -267,15 +276,6 @@
     <category>Internacional</category>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000130870.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Protestan frente a la Embajada de El Salvador en Washington contra el régimen de excepción</title>
-    <link>https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/protesta-embajada-el-salvador-washington-regimen-de-excepcion-madres-vigilia-ues.html</guid>
-    <description>Más de 100 organizaciones firmaron una carta que pide el fin del régimen. En San Salvador, madres de detenidos hicieron una vigilia frente a la Universidad de El Salvador.</description>
-    <category>Política</category>
-    <pubDate>Fri, 11 Dec 2026 15:50:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/protesta-embajada-el-salvador-washington-regimen-excepcion.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

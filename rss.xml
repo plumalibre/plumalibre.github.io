@@ -5,8 +5,17 @@
   <link>https://plumalibre.press/</link>
   <description>Medio de comunicación digital independiente de Sonsonate, El Salvador. Cobertura local, nacional e internacional.</description>
   <language>es-SV</language>
-  <lastBuildDate>Wed, 23 Dec 2026 23:36:26 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 02:50:10 +0000</lastBuildDate>
   <atom:link href="https://plumalibre.press/rss.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Starlink recibe concesión de 10 años sin pagar por el espectro</title>
+    <link>https://plumalibre.press/articulos/starlink-recibe-concesion-10-anos-sin-pagar-por-el-espectro.html</link>
+    <guid isPermaLink="true">https://plumalibre.press/articulos/starlink-recibe-concesion-10-anos-sin-pagar-por-el-espectro.html</guid>
+    <description>La SIGET otorgó a Starlink El Salvador una concesión para dar internet satelital directo a celulares, con exoneración del precio base y la tasa anual.</description>
+    <category>Económico</category>
+    <pubDate>Wed, 23 Dec 2026 20:49:00 -0600</pubDate>
+    <enclosure url="https://plumalibre.press/assets/starlink-concesion-siget-el-salvador-antena.jpg" length="0" type="image/jpeg"/>
+  </item>
   <item>
     <title>Dos años de la minería: piden volver a prohibirla</title>
     <link>https://plumalibre.press/articulos/dos-anos-de-la-mineria-piden-volver-a-prohibirla.html</link>
@@ -267,15 +276,6 @@
     <category>Cultura</category>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
     <enclosure url="https://plumalibre.press/assets/1000131655.jpg" length="0" type="image/jpeg"/>
-  </item>
-  <item>
-    <title>Condenan a 50 pandilleros de Juayúa y Salcoatitán a penas de hasta 60 años de cárcel</title>
-    <link>https://plumalibre.press/articulos/condenan-50-pandilleros-juayua-salcoatitan-penas-hasta-60-anos.html</link>
-    <guid isPermaLink="true">https://plumalibre.press/articulos/condenan-50-pandilleros-juayua-salcoatitan-penas-hasta-60-anos.html</guid>
-    <description>El Tribunal Tercero contra el Crimen Organizado de Santa Ana impuso penas de entre 25 y 60 años a integrantes de una clica que operaba en Sonsonate Norte.</description>
-    <category>Social</category>
-    <pubDate>Sat, 12 Dec 2026 23:06:00 -0600</pubDate>
-    <enclosure url="https://plumalibre.press/assets/condenados-clica-juayua-salcoatitan-centros-judiciales.jpg" length="0" type="image/jpeg"/>
   </item>
 </channel>
 </rss>

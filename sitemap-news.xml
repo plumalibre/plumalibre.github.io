@@ -1,27 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://plumalibre.press/articulos/starlink-recibe-concesion-10-anos-sin-pagar-por-el-espectro.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T20:56:00-06:00</news:publication_date>
-      <news:title>Starlink recibe concesión de 10 años sin pagar por el espectro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/dos-anos-de-la-mineria-piden-volver-a-prohibirla.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T17:36:00-06:00</news:publication_date>
-      <news:title>Dos años de la minería: piden volver a prohibirla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://plumalibre.press/articulos/asamblea-aprueba-otros-75-millones-en-deuda-por-la-sequia.html</loc>
-    <news:news>
-      <news:publication><news:name>Pluma Libre</news:name><news:language>es</news:language></news:publication>
-      <news:publication_date>2026-12-23T14:39:00-06:00</news:publication_date>
-      <news:title>Asamblea aprueba otros $75 millones en deuda por la sequía</news:title>
-    </news:news>
-  </url>
 </urlset>
